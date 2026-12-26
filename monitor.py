@@ -13,6 +13,7 @@ import random
 import re
 import sys
 import time
+from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -29,6 +30,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 ROOT = Path(__file__).resolve().parent
 CONFIG_PATH = ROOT / "config.yml"
 STATE_PATH = ROOT / "state" / "seen.json"
+PENDING_PATH = ROOT / "state" / "pending.json"
 MAX_REMEMBERED_JOBS = 5000
 PAGE_ATTEMPTS = 3
 
@@ -131,6 +133,104 @@ def stable_job_key(job_id, link):
     return None
 
 
+def load_pending():
+    if not PENDING_PATH.exists():
+        return {}, 0
+    try:
+        data = json.loads(PENDING_PATH.read_text(encoding="utf-8"))
+        jobs = {j["key"]: j for j in data["jobs"]}
+        return jobs, int(data["poor_runs"])
+    except (KeyError, TypeError, ValueError):
+        raise SetupError("state/pending.json is damaged. Restore it or delete it to clear the queue.")
+
+
+def save_pending(jobs, poor_runs):
+    # Keep only dated, unsent cards. Don't publish search tracking URLs.
+    cards = []
+    for job in jobs.values():
+        if job["posted_at"] is None:
+            continue
+        if not job["key"].startswith("job:"):
+            continue
+        card = {field: job[field] for field in ("key", "title", "company", "location", "posted_at")}
+        card["link"] = "https://www.linkedin.com/jobs/view/" + card["key"][4:]
+        cards.append(card)
+    data = {"jobs": cards, "poor_runs": poor_runs}
+    PENDING_PATH.parent.mkdir(parents=True, exist_ok=True)
+    PENDING_PATH.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+
+
+# ----------------------------
+# Ranking across all searches
+# ----------------------------
+def season_rank(title):
+    """Use title evidence only. LinkedIn often ignores the season in a query."""
+    title = (title or "").lower()
+    summer = re.search(r"\bsummer\b", title)
+    fall = re.search(r"\b(fall|autumn)\b", title)
+    year = re.search(r"\b2027\b|['\u2019]27\b|\b(?:summer|fall|autumn)\s+27\b", title)
+    if summer:
+        return 0 if year else 1
+    if fall and year:
+        return 2
+    return 3
+
+
+TIERS = ("Summer 2027", "Summer, year unclear", "Fall 2027", "Other / unclear")
+
+
+def posted_time(label, observed, timestamp=None):
+    # A date without a time zone and clock is too coarse for hourly sorting.
+    if timestamp:
+        try:
+            dt = datetime.fromisoformat(timestamp.replace("Z", "+00:00"))
+            if dt.tzinfo and dt.timestamp() <= observed:
+                return int(dt.timestamp())
+        except ValueError:
+            pass
+    label = (label or "").lower()
+    if "just now" in label or "moments ago" in label:
+        return observed
+    match = re.search(
+        r"\b(\d+|an?)\s*(seconds?|secs?|s|minutes?|mins?|m|hours?|hrs?|h|days?|d|weeks?|w|months?|years?)\b",
+        label,
+    )
+    if not match:
+        return None
+    count, unit = match.groups()
+    seconds = {"s": 1, "m": 60, "h": 3600, "d": 86400, "w": 604800, "y": 31536000}
+    scale = 2592000 if unit.startswith("month") else seconds[unit[0]]
+    return observed - (int(count) if count.isdigit() else 1) * scale
+
+
+def sort_key(job):
+    posted = job["posted_at"]
+    return (season_rank(job["title"]), posted is None, -(posted or 0), job["key"])
+
+
+def add_candidate(pool, job, seen, config):
+    key = job["key"]
+    if key in seen or not is_wanted(job, config):
+        pool.pop(key, None)
+        return
+    previous = pool.get(key)
+    if previous and previous["posted_at"] is not None:
+        # Re-reading "1 hour ago" must never extend the lifetime of a queued card.
+        job["posted_at"] = min(previous["posted_at"], job["posted_at"] or previous["posted_at"])
+    pool[key] = job
+
+
+def age_label(posted, now):
+    if posted is None:
+        return "unknown time"
+    minutes = max(0, (now - posted) // 60)
+    if minutes < 1:
+        return "just now"
+    if minutes < 60:
+        return f"~{minutes} min ago"
+    return f"~{minutes // 60} hr ago"
+
+
 # ----------------------------
 # Scraping
 # ----------------------------
@@ -159,6 +259,7 @@ def text_of(card, selector):
 
 def parse_jobs(html: str) -> list:
     jobs = []
+    observed = int(time.time())
     for card in BeautifulSoup(html, "html.parser").select("div.job-search-card"):
         match = re.search(r"jobPosting:(\d+)", card.get("data-entity-urn") or "")
         link_el = card.select_one("a.base-card__full-link")
@@ -166,12 +267,15 @@ def parse_jobs(html: str) -> list:
         key = stable_job_key(match.group(1) if match else None, link)
         if not key:
             continue
+        date = card.select_one("time")
+        posted = date.get_text(strip=True) if date else None
         jobs.append({
             "key": key,
             "title": text_of(card, "h3.base-search-card__title"),
             "company": text_of(card, "h4.base-search-card__subtitle"),
             "location": text_of(card, "span.job-search-card__location"),
-            "posted": text_of(card, "time.job-search-card__listdate--new, time.job-search-card__listdate"),
+            "posted": posted,
+            "posted_at": posted_time(posted, observed, date.get("datetime") if date else None),
             "link": link,
         })
     return jobs
@@ -275,46 +379,67 @@ def run(preview: bool = False) -> None:
         time.sleep(random.randint(5, 45))  # don't hit the site on exact clock times
 
     seen = load_seen_jobs()
-    found = sent = 0
+    pending, poor_runs = load_pending()
+    pool = {}
+    for job in pending.values():
+        add_candidate(pool, job, seen, config)
+
+    empty = 0
+    total = len(config["searches"])
+    for i, search in enumerate(config["searches"]):
+        if i:
+            time.sleep(random.randint(3, 10))
+        print(f"Searching: {search['keywords']} in {search['location']}")
+        jobs = scrape_jobs(build_search_url(search, config["posted_within_hours"]))
+        print(f"  {len(jobs)} jobs on the page")
+        if not jobs:
+            empty += 1
+        for job in jobs:
+            add_candidate(pool, job, seen, config)
+
+    now = int(time.time())
+    cutoff = now - config["posted_within_hours"] * 3600
+    pool = {k: j for k, j in pool.items() if j["posted_at"] is None or j["posted_at"] > cutoff}
+    ranked = sorted(pool.values(), key=sort_key)
+    batch = ranked[:config["max_alerts_per_run"]]
+    print(f"{len(ranked)} unique eligible jobs. {empty}/{total} searches returned no cards.")
+    for rank, name in enumerate(TIERS):
+        print(f"  {name}: {sum(season_rank(j['title']) == rank for j in ranked)} eligible")
+
+    poor_runs = poor_runs + 1 if empty * 2 >= total else 0
+    warning = (f"Job alerts: {empty}/{total} searches returned no job cards. "
+               "Check the Actions logs for empty results, login pages or browser errors.")
+    if poor_runs:
+        print(f"::warning::{warning}")
+    sent = 0
     send_failed = False
     try:
-        for i, search in enumerate(config["searches"]):
-            if i:
-                time.sleep(random.randint(3, 10))
-            print(f"Searching: {search['keywords']} in {search['location']}")
-            jobs = scrape_jobs(build_search_url(search, config["posted_within_hours"]))
-            found += len(jobs)
-            print(f"  {len(jobs)} jobs on the page")
-
-            for job in jobs:
-                if job["key"] in seen:
-                    continue
-                if not is_wanted(job, config):
-                    seen[job["key"]] = None
-                    continue
-                if sent >= config["max_alerts_per_run"]:
-                    break
-                if preview:
-                    print(f"  WOULD SEND: {job['title']} @ {job['company']} ({job['location']})")
-                elif not send_text(format_message(job), token, chat_id):
-                    send_failed = True
-                    break
-                else:
-                    time.sleep(1)  # Telegram allows about one message a second
-                seen[job["key"]] = None  # only once sent, so a failed one is tried again
-                sent += 1
-            if send_failed:
+        for job in batch:
+            job["posted"] = age_label(job["posted_at"], now)
+            if preview:
+                print(f"  WOULD SEND: {job['title']} @ {job['company']} ({job['location']}) "
+                      f"[{TIERS[season_rank(job['title'])]}, {job['posted']}]")
+            elif not send_text(format_message(job), token, chat_id):
+                send_failed = True
                 break
+            else:
+                seen[job["key"]] = None
+                del pool[job["key"]]
+                time.sleep(1)
+            sent += 1
+        # One status message per incident, separate from the job quota.
+        if not preview and poor_runs == 2:
+            if send_failed or not send_text(warning, token, chat_id):
+                poor_runs = 1  # retry the warning if the problem continues
+                send_failed = True
     finally:
         if not preview:
             save_seen_jobs(seen)
+            save_pending(pool, poor_runs)
 
     print(f"Done. {sent} {'would be ' if preview else ''}sent.")
     if send_failed:
         raise SetupError("A Telegram message failed. The reason is above; unsent jobs are tried again next run.")
-    if not found:
-        print("WARNING: no jobs found. Either nothing matches your searches, or LinkedIn "
-              "showed its sign-in page. If it keeps happening, try broader keywords.")
 
 
 def main() -> int:
