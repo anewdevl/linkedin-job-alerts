@@ -7,11 +7,92 @@
 # Each block starting with "- keywords" is one LinkedIn search.
 # To add another search, copy a whole block and paste it below.
 searches:
-  - keywords: "Software Engineer New Grad"   # what you'd type in LinkedIn's search box
-    location: "United States"                # a city, state or country, e.g. "New York, NY"
+  - keywords: "Software Engineer Intern Summer 2027"
+    location: "United States"
 
-  # - keywords: "Data Analyst"
-  #   location: "London, United Kingdom"
+  - keywords: "Software Developer Intern Summer 2027"
+    location: "United States"
+
+  - keywords: "Full Stack Developer Intern 2027"
+    location: "United States"
+
+  - keywords: "Backend Engineer Intern 2027"
+    location: "United States"
+
+  - keywords: "Frontend Engineer Intern 2027"
+    location: "United States"
+
+  - keywords: "Data Analyst Intern Summer 2027"
+    location: "United States"
+
+  - keywords: "Data Science Intern Summer 2027"
+    location: "United States"
+
+  - keywords: "Data Engineer Intern Summer 2027"
+    location: "United States"
+
+  - keywords: "Machine Learning Intern 2027"
+    location: "United States"
+
+  - keywords: "Artificial Intelligence Intern 2027"
+    location: "United States"
+
+  - keywords: "Applied Scientist Intern 2027"
+    location: "United States"
+
+  - keywords: "AI Research Intern 2027"
+    location: "United States"
+
+  - keywords: "Technology Consulting Intern 2027"
+    location: "United States"
+
+  - keywords: "Consulting Summer Analyst 2027"
+    location: "United States"
+
+  - keywords: "Business Analyst Intern 2027"
+    location: "United States"
+
+  - keywords: "Business Intelligence Intern 2027"
+    location: "United States"
+
+  - keywords: "Product Management Intern 2027"
+    location: "United States"
+
+  - keywords: "Cloud Engineer Intern 2027"
+    location: "United States"
+
+  - keywords: "DevOps Intern 2027"
+    location: "United States"
+
+  - keywords: "Cybersecurity Intern 2027"
+    location: "United States"
+
+  - keywords: "Solutions Engineer Intern 2027"
+    location: "United States"
+
+  - keywords: "Information Technology Intern 2027"
+    location: "United States"
+
+  - keywords: "Technology Summer Analyst 2027"
+    location: "United States"
+
+  - keywords: "Software Engineer Intern Fall 2027"
+    location: "United States"
+
+  - keywords: "Data Science Intern Fall 2027"
+    location: "United States"
+
+  - keywords: "Machine Learning Intern Fall 2027"
+    location: "United States"
+
+  - keywords: "Software Engineering Co-op Fall 2027"
+    location: "United States"
+
+  - keywords: "Data Analytics Co-op Fall 2027"
+    location: "United States"
+
+  - keywords: "Technology Consulting Intern Fall 2027"
+    location: "United States"
 
 # ---- 2. HOW RECENT? ----------------------------------------
 # Only look at jobs posted in the last X hours. 24 is a good default.
@@ -20,11 +101,11 @@ posted_within_hours: 24
 # ---- 3. FILTER BY JOB TITLE (optional) ---------------------
 # Only alert me if the title contains at least ONE of these. [] means no filter.
 #   Example: ["new grad", "junior", "entry level"]
-title_must_include: []
+title_must_include: ["intern", "internship", "internships", "summer analyst", "summer associate", "co-op", "co op", "coop", "fall analyst"]
 
 # Never alert me if the title contains ANY of these. [] means no filter.
 #   Example: ["senior", "staff", "principal", "manager"]
-title_must_not_include: ["senior", "sr", "staff", "principal"]
+title_must_not_include: ["senior", "sr", "staff", "principal", "director", "2026", "2028", "spring 2027", "winter 2027"]
 
 # ---- 4. COMPANIES TO SKIP (optional) -----------------------
 # Exact company names as LinkedIn shows them. Capital letters don't matter.
