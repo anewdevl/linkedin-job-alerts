@@ -2,9 +2,8 @@ name: Job Alerts
 
 on:
   schedule:
-    # Every hour, at 17 minutes past. GitHub often runs scheduled jobs late or skips some.
-    # Every 3 hours would be: "17 */3 * * *"
-    - cron: "17 * * * *"
+    # Hourly target at :17 with fallback checks at :37 and :57.
+    - cron: "17,37,57 * * * *"
 
   workflow_dispatch:
     inputs:
@@ -35,24 +34,47 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Check hourly schedule
+        id: clock
+        shell: python
+        run: |
+          import os, time
+          from pathlib import Path
+          now = int(time.time())
+          marker = Path("state/last_scan")
+          last = int(marker.read_text()) if marker.exists() else 0
+          same_window = (now - 17*60)//3600 <= (last - 17*60)//3600
+          if os.environ["GITHUB_EVENT_NAME"] == "schedule" and (same_window or now-last < 45*60):
+              print("Skipping backup after recent scan")
+          else:
+              with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                  print("due=yes", file=out)
+                  print(f"start={now}", file=out)
 
       - name: Set up Python
+        if: steps.clock.outputs.due == 'yes'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: pip
 
       - name: Install dependencies
+        if: steps.clock.outputs.due == 'yes'
         run: pip install -r requirements.txt
 
       - name: Set up Chrome
-        if: env.MODE != 'test'
+        if: steps.clock.outputs.due == 'yes' && env.MODE != 'test'
         id: chrome
         uses: browser-actions/setup-chrome@v2
         with:
           install-chromedriver: true
 
       - name: Job alerts
+        id: scan
+        if: steps.clock.outputs.due == 'yes'
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
@@ -62,8 +84,12 @@ jobs:
 
       # Remember which jobs were already sent, even if a later message failed
       - name: Save sent jobs
-        if: always() && env.MODE == 'run'
+        if: always() && env.MODE == 'run' && steps.scan.outcome != 'skipped' && steps.clock.outputs.due == 'yes'
         run: |
+          if [[ "${{ steps.scan.outcome }}" == success ]]; then
+            echo "${{ steps.clock.outputs.start }}" > state/last_scan
+            git add state/last_scan
+          fi
           git add state/seen.json
           if [ -f state/pending.json ]; then
             git add state/pending.json
