@@ -1,974 +1,6 @@
 {
   "jobs": [
     {
-      "key": "job:4474545813",
-      "title": "Software Engineer intern (Global Traffic Architecture) - 2027 Summer",
-      "company": "ByteDance",
-      "location": "San Jose, CA",
-      "posted_at": 1798280296,
-      "link": "https://www.linkedin.com/jobs/view/4474545813"
-    },
-    {
-      "key": "job:4498831047",
-      "title": "Intern \u2013 Application Developer (Hybrid: Onsite & Remote)",
-      "company": "US Foods",
-      "location": "Rosemont, IL",
-      "posted_at": 1798276158,
-      "link": "https://www.linkedin.com/jobs/view/4498831047"
-    },
-    {
-      "key": "job:4497726097",
-      "title": "2027 Summer - Computational Software Engineering Intern - PhD",
-      "company": "Lam Research",
-      "location": "Waltham, MA",
-      "posted_at": 1798278977,
-      "link": "https://www.linkedin.com/jobs/view/4497726097"
-    },
-    {
-      "key": "job:4475064143",
-      "title": "Software Development Engineer Intern (Network Automation) - 2027 Summer",
-      "company": "ByteDance",
-      "location": "San Jose, CA",
-      "posted_at": 1798279475,
-      "link": "https://www.linkedin.com/jobs/view/4475064143"
-    },
-    {
-      "key": "job:4473908542",
-      "title": "Engineering Intern",
-      "company": "Gentherm",
-      "location": "Novi, MI",
-      "posted_at": 1798279142,
-      "link": "https://www.linkedin.com/jobs/view/4473908542"
-    },
-    {
-      "key": "job:4498830970",
-      "title": "Application Integration Intern",
-      "company": "ENGIE North America Inc.",
-      "location": "Houston, TX",
-      "posted_at": 1798282144,
-      "link": "https://www.linkedin.com/jobs/view/4498830970"
-    },
-    {
-      "key": "job:4496155449",
-      "title": "Digital Firmware Engineer Intern",
-      "company": "Tactile Medical",
-      "location": "Minneapolis, MN",
-      "posted_at": 1798287850,
-      "link": "https://www.linkedin.com/jobs/view/4496155449"
-    },
-    {
-      "key": "job:4472993673",
-      "title": "Software Engineering Intern",
-      "company": "Range",
-      "location": "McLean, VA",
-      "posted_at": 1798285744,
-      "link": "https://www.linkedin.com/jobs/view/4472993673"
-    },
-    {
-      "key": "job:4471752097",
-      "title": "2027 Summer Internship - Machine Learning Engineer",
-      "company": "Q2",
-      "location": "Cary, NC",
-      "posted_at": 1798279475,
-      "link": "https://www.linkedin.com/jobs/view/4471752097"
-    },
-    {
-      "key": "job:4464804440",
-      "title": "Software Engineer Co-Op",
-      "company": "Thomson Reuters",
-      "location": "Rochester, NY",
-      "posted_at": 1798282504,
-      "link": "https://www.linkedin.com/jobs/view/4464804440"
-    },
-    {
-      "key": "job:4453810100",
-      "title": "Machine Learning Engineer Intern (E-Commerce) - 2027 Start (PhD)",
-      "company": "TikTok USDS Joint Venture",
-      "location": "San Jose, CA",
-      "posted_at": 1798282751,
-      "link": "https://www.linkedin.com/jobs/view/4453810100"
-    },
-    {
-      "key": "job:4464940259",
-      "title": "Computer Vision/Machine Learning Intern, 2027",
-      "company": "Allen Control Systems",
-      "location": "Austin, TX",
-      "posted_at": 1798283650,
-      "link": "https://www.linkedin.com/jobs/view/4464940259"
-    },
-    {
-      "key": "job:4505284509",
-      "title": "Robotics Infrastructure Software Intern",
-      "company": "Anyware Robotics",
-      "location": "Fremont, CA",
-      "posted_at": 1798279726,
-      "link": "https://www.linkedin.com/jobs/view/4505284509"
-    },
-    {
-      "key": "job:4498591454",
-      "title": "Machine Learning Engineer Intern",
-      "company": "Paylocity",
-      "location": "Pittsford, NY",
-      "posted_at": 1798287398,
-      "link": "https://www.linkedin.com/jobs/view/4498591454"
-    },
-    {
-      "key": "job:4496141053",
-      "title": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
-      "company": "Meta",
-      "location": "New York, NY",
-      "posted_at": 1798288138,
-      "link": "https://www.linkedin.com/jobs/view/4496141053"
-    },
-    {
-      "key": "job:4506604247",
-      "title": "Data Engineer Intern",
-      "company": "AgileGrid Solutions",
-      "location": "United States",
-      "posted_at": 1798287238,
-      "link": "https://www.linkedin.com/jobs/view/4506604247"
-    },
-    {
-      "key": "job:4475062162",
-      "title": "Software Engineer - Intern (CIS) - 2027 Start",
-      "company": "ByteDance",
-      "location": "Seattle, WA",
-      "posted_at": 1798280296,
-      "link": "https://www.linkedin.com/jobs/view/4475062162"
-    },
-    {
-      "key": "job:4463060692",
-      "title": "AI intern",
-      "company": "Graco",
-      "location": "French Lake, MN",
-      "posted_at": 1798287986,
-      "link": "https://www.linkedin.com/jobs/view/4463060692"
-    },
-    {
-      "key": "job:4414657056",
-      "title": "Technology Engineering Intern",
-      "company": "Legends Global",
-      "location": "Frisco, TX",
-      "posted_at": 1798282162,
-      "link": "https://www.linkedin.com/jobs/view/4414657056"
-    },
-    {
-      "key": "job:4498589512",
-      "title": "Teza 2027 \"Quantitative Research\" Internship",
-      "company": "Teza Technologies",
-      "location": "Austin, TX",
-      "posted_at": 1798288206,
-      "link": "https://www.linkedin.com/jobs/view/4498589512"
-    },
-    {
-      "key": "job:4475058356",
-      "title": "Multi-Cloud CDN Scheduling Platform Engineer Intern (CDN Platform) - 2027 Summer",
-      "company": "ByteDance",
-      "location": "Seattle, WA",
-      "posted_at": 1798279555,
-      "link": "https://www.linkedin.com/jobs/view/4475058356"
-    },
-    {
-      "key": "job:4497570797",
-      "title": "Research PhD Intern - AI Systems",
-      "company": "Intel",
-      "location": "Hillsboro, OR",
-      "posted_at": 1798285790,
-      "link": "https://www.linkedin.com/jobs/view/4497570797"
-    },
-    {
-      "key": "job:4498840851",
-      "title": "Data Transformation Intern",
-      "company": "ENGIE North America Inc.",
-      "location": "Houston, TX",
-      "posted_at": 1798282190,
-      "link": "https://www.linkedin.com/jobs/view/4498840851"
-    },
-    {
-      "key": "job:4480633839",
-      "title": "Research Scientist Intern, AI Alignment",
-      "company": "Meta",
-      "location": "Seattle, WA",
-      "posted_at": 1798287866,
-      "link": "https://www.linkedin.com/jobs/view/4480633839"
-    },
-    {
-      "key": "job:4455954638",
-      "title": "AI Automation Intern",
-      "company": "AMETEK",
-      "location": "Orange, CA",
-      "posted_at": 1798278659,
-      "link": "https://www.linkedin.com/jobs/view/4455954638"
-    },
-    {
-      "key": "job:4498581001",
-      "title": "Intern, Advanced Analytics & Product Delivery",
-      "company": "First Financial Bank",
-      "location": "Cincinnati, OH",
-      "posted_at": 1798287942,
-      "link": "https://www.linkedin.com/jobs/view/4498581001"
-    },
-    {
-      "key": "job:4498875451",
-      "title": "Intern, Performance Reporting",
-      "company": "ENGIE North America Inc.",
-      "location": "Houston, TX",
-      "posted_at": 1798282332,
-      "link": "https://www.linkedin.com/jobs/view/4498875451"
-    },
-    {
-      "key": "job:4464570974",
-      "title": "Intern, Damages & Valuations (Summer 2027)",
-      "company": "Secretariat",
-      "location": "Los Angeles, CA",
-      "posted_at": 1798282230,
-      "link": "https://www.linkedin.com/jobs/view/4464570974"
-    },
-    {
-      "key": "job:4490795679",
-      "title": "Risk Strategy Intern",
-      "company": "Ramp",
-      "location": "New York, NY",
-      "posted_at": 1798287522,
-      "link": "https://www.linkedin.com/jobs/view/4490795679"
-    },
-    {
-      "key": "job:4482787250",
-      "title": "Business Analyst & Self-Service Adoption Intern",
-      "company": "Badger Meter",
-      "location": "Milwaukee, WI",
-      "posted_at": 1798279682,
-      "link": "https://www.linkedin.com/jobs/view/4482787250"
-    },
-    {
-      "key": "job:4437474075",
-      "title": "Supply Chain Intern",
-      "company": "Huntsman Corporation",
-      "location": "The Woodlands, TX",
-      "posted_at": 1798290724,
-      "link": "https://www.linkedin.com/jobs/view/4437474075"
-    },
-    {
-      "key": "job:4490732995",
-      "title": "Continuous Improvement Intern",
-      "company": "Entegris",
-      "location": "Bloomington, MN",
-      "posted_at": 1798279528,
-      "link": "https://www.linkedin.com/jobs/view/4490732995"
-    },
-    {
-      "key": "job:4504286975",
-      "title": "Customer Success Intern",
-      "company": "BrilliaCore",
-      "location": "Milwaukee, WI",
-      "posted_at": 1798283128,
-      "link": "https://www.linkedin.com/jobs/view/4504286975"
-    },
-    {
-      "key": "job:4498561095",
-      "title": "EIC Transformation Intern",
-      "company": "Cushman & Wakefield",
-      "location": "St Louis, MO",
-      "posted_at": 1798278630,
-      "link": "https://www.linkedin.com/jobs/view/4498561095"
-    },
-    {
-      "key": "job:4498563848",
-      "title": "IT Operations Finance Intern \u2013 Summer 2027 \u2013 Onsite in Dallas, TX",
-      "company": "Tenet Healthcare",
-      "location": "Dallas, TX",
-      "posted_at": 1798278630,
-      "link": "https://www.linkedin.com/jobs/view/4498563848"
-    },
-    {
-      "key": "job:4464921258",
-      "title": "Business Intelligence/Data Insights Intern",
-      "company": "Southern Farm Bureau Life Insurance Company",
-      "location": "Jackson, MS",
-      "posted_at": 1798278630,
-      "link": "https://www.linkedin.com/jobs/view/4464921258"
-    },
-    {
-      "key": "job:4496144918",
-      "title": "Business Process Analyst Intern",
-      "company": "Tactile Medical",
-      "location": "Minneapolis, MN",
-      "posted_at": 1798288084,
-      "link": "https://www.linkedin.com/jobs/view/4496144918"
-    },
-    {
-      "key": "job:4460624879",
-      "title": "2027 MBA /MFE Summer Intern \u2013 Associate, Portfolio Management",
-      "company": "PIMCO",
-      "location": "Newport Beach, CA",
-      "posted_at": 1798280112,
-      "link": "https://www.linkedin.com/jobs/view/4460624879"
-    },
-    {
-      "key": "job:4496137688",
-      "title": "Supply Chain Intern (Summer 2027)",
-      "company": "Amrize",
-      "location": "Chicago, IL",
-      "posted_at": 1798282230,
-      "link": "https://www.linkedin.com/jobs/view/4496137688"
-    },
-    {
-      "key": "job:4506385852",
-      "title": "Internship - Research & Applied Psychometrics",
-      "company": "Ascend Learning",
-      "location": "United States",
-      "posted_at": 1798287342,
-      "link": "https://www.linkedin.com/jobs/view/4506385852"
-    },
-    {
-      "key": "job:4480090775",
-      "title": "Data Science Intern (2027 Start)",
-      "company": "Databricks",
-      "location": "Mountain View, CA",
-      "posted_at": 1798282241,
-      "link": "https://www.linkedin.com/jobs/view/4480090775"
-    },
-    {
-      "key": "job:4480090777",
-      "title": "Data Science Intern (2027 Start)",
-      "company": "Databricks",
-      "location": "San Francisco, CA",
-      "posted_at": 1798282241,
-      "link": "https://www.linkedin.com/jobs/view/4480090777"
-    },
-    {
-      "key": "job:4473943811",
-      "title": "Applied Scientist Intern",
-      "company": "Ramp",
-      "location": "New York, NY",
-      "posted_at": 1798286741,
-      "link": "https://www.linkedin.com/jobs/view/4473943811"
-    },
-    {
-      "key": "job:4480638615",
-      "title": "Research Scientist Intern, Central Applied Science (PhD)",
-      "company": "Meta",
-      "location": "Menlo Park, CA",
-      "posted_at": 1798284006,
-      "link": "https://www.linkedin.com/jobs/view/4480638615"
-    },
-    {
-      "key": "job:4490775463",
-      "title": "Research & Design Intern",
-      "company": "Minitab",
-      "location": "State College, PA",
-      "posted_at": 1798289032,
-      "link": "https://www.linkedin.com/jobs/view/4490775463"
-    },
-    {
-      "key": "job:4481365019",
-      "title": "Intern - Process Integration Engineer",
-      "company": "Micron Technology",
-      "location": "Boise, ID",
-      "posted_at": 1798275928,
-      "link": "https://www.linkedin.com/jobs/view/4481365019"
-    },
-    {
-      "key": "job:4464112124",
-      "title": "Water Resources Management Intern (Summer 2027)",
-      "company": "HDR",
-      "location": "Omaha, NE",
-      "posted_at": 1798278952,
-      "link": "https://www.linkedin.com/jobs/view/4464112124"
-    },
-    {
-      "key": "job:4474545791",
-      "title": "Multi-Cloud CDN Scheduling Platform Engineer Intern (CDN Platform) - 2027 Summer",
-      "company": "ByteDance",
-      "location": "San Jose, CA",
-      "posted_at": 1798280296,
-      "link": "https://www.linkedin.com/jobs/view/4474545791"
-    },
-    {
-      "key": "job:4474551500",
-      "title": "Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start",
-      "company": "ByteDance",
-      "location": "San Jose, CA",
-      "posted_at": 1798279555,
-      "link": "https://www.linkedin.com/jobs/view/4474551500"
-    },
-    {
-      "key": "job:4474545744",
-      "title": "Multi-Cloud CDN Scheduling Platform Engineer Intern (CDN Platform) - 2027 Summer",
-      "company": "ByteDance",
-      "location": "San Jose, CA",
-      "posted_at": 1798280296,
-      "link": "https://www.linkedin.com/jobs/view/4474545744"
-    },
-    {
-      "key": "job:4456194338",
-      "title": "Machine Learning Engineer Intern (E-Commerce Risk Control)- 2027 Start (PhD)",
-      "company": "ByteDance",
-      "location": "Seattle, WA",
-      "posted_at": 1798279565,
-      "link": "https://www.linkedin.com/jobs/view/4456194338"
-    },
-    {
-      "key": "job:4473987243",
-      "title": "Video/Image AI/ML Software Engineer Intern (Multimedia) - 2027 Start (PhD) - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD)",
-      "company": "ByteDance",
-      "location": "San Diego, CA",
-      "posted_at": 1798278659,
-      "link": "https://www.linkedin.com/jobs/view/4473987243"
-    },
-    {
-      "key": "job:4480654006",
-      "title": "Research Scientist Intern, FAIR - Multimodal Foundations (PhD)",
-      "company": "Meta",
-      "location": "Bellevue, WA",
-      "posted_at": 1798285859,
-      "link": "https://www.linkedin.com/jobs/view/4480654006"
-    },
-    {
-      "key": "job:4498848964",
-      "title": "Human Interactive Driving Research Intern, World Models",
-      "company": "Toyota Research Institute",
-      "location": "Los Altos, CA",
-      "posted_at": 1798285859,
-      "link": "https://www.linkedin.com/jobs/view/4498848964"
-    },
-    {
-      "key": "job:4474563079",
-      "title": "Research Intern (AI Compute) - 2027 Start (PhD)",
-      "company": "ByteDance",
-      "location": "San Jose, CA",
-      "posted_at": 1798278673,
-      "link": "https://www.linkedin.com/jobs/view/4474563079"
-    },
-    {
-      "key": "job:4456161379",
-      "title": "Intern, Global Transaction Tax - Summer 2027",
-      "company": "Alvarez & Marsal",
-      "location": "Miami, FL",
-      "posted_at": 1798276569,
-      "link": "https://www.linkedin.com/jobs/view/4456161379"
-    },
-    {
-      "key": "job:4480654005",
-      "title": "Research Scientist Intern, Agents (PhD)",
-      "company": "Meta",
-      "location": "Menlo Park, CA",
-      "posted_at": 1798285884,
-      "link": "https://www.linkedin.com/jobs/view/4480654005"
-    },
-    {
-      "key": "job:4474564006",
-      "title": "Research Scientist Intern - Multimodal Sensing & On-Device Perception - Global Frontier Tech Recruitment Program - 2027 Start (PHD)",
-      "company": "ByteDance",
-      "location": "San Jose, CA",
-      "posted_at": 1798278684,
-      "link": "https://www.linkedin.com/jobs/view/4474564006"
-    },
-    {
-      "key": "job:4497536881",
-      "title": "2027 mRNA Process Development Intern",
-      "company": "AbbVie",
-      "location": "North Chicago, IL",
-      "posted_at": 1798288643,
-      "link": "https://www.linkedin.com/jobs/view/4497536881"
-    },
-    {
-      "key": "job:4482770298",
-      "title": "Intern/Co-op - Cyber Security (Spring & Summer 2027)",
-      "company": "Langan Engineering & Environmental Services",
-      "location": "Parsippany, NJ",
-      "posted_at": 1798279758,
-      "link": "https://www.linkedin.com/jobs/view/4482770298"
-    },
-    {
-      "key": "job:4504297442",
-      "title": "Technical Sales & Consulting Internship",
-      "company": "Sterling Bridge",
-      "location": "Milwaukee, WI",
-      "posted_at": 1798282309,
-      "link": "https://www.linkedin.com/jobs/view/4504297442"
-    },
-    {
-      "key": "job:4464953284",
-      "title": "Environmental Engineering Intern - Environmental Services, Environmental Engineering (Southfield, MI)",
-      "company": "Burns & McDonnell",
-      "location": "Southfield, MI",
-      "posted_at": 1798290955,
-      "link": "https://www.linkedin.com/jobs/view/4464953284"
-    },
-    {
-      "key": "job:4482808535",
-      "title": "FAYETTEVILLE - Transportation, Internship",
-      "company": "BGE, Inc.",
-      "location": "Fayetteville, AR",
-      "posted_at": 1798280207,
-      "link": "https://www.linkedin.com/jobs/view/4482808535"
-    },
-    {
-      "key": "job:4457250798",
-      "title": "Technical Sales Intern - Food & Beverage Market",
-      "company": "Solenis",
-      "location": "Washington, DC",
-      "posted_at": 1798282309,
-      "link": "https://www.linkedin.com/jobs/view/4457250798"
-    },
-    {
-      "key": "job:4481120993",
-      "title": "HR Innovation and Automation Intern",
-      "company": "Teradata",
-      "location": "San Diego, CA",
-      "posted_at": 1798276607,
-      "link": "https://www.linkedin.com/jobs/view/4481120993"
-    },
-    {
-      "key": "job:4498564802",
-      "title": "MBA Intern: Collins Aerospace Strategy & Business Development (Summer 2027)",
-      "company": "Collins Aerospace",
-      "location": "Arlington, VA",
-      "posted_at": 1798278732,
-      "link": "https://www.linkedin.com/jobs/view/4498564802"
-    },
-    {
-      "key": "job:4488971071",
-      "title": "Advanced Energy Intern",
-      "company": "TRC Companies, Inc.",
-      "location": "Oakland, CA",
-      "posted_at": 1798279022,
-      "link": "https://www.linkedin.com/jobs/view/4488971071"
-    },
-    {
-      "key": "job:4496103880",
-      "title": "Security Technical Intern",
-      "company": "General Dynamics Information Technology",
-      "location": "Windsor Mill, MD",
-      "posted_at": 1798276038,
-      "link": "https://www.linkedin.com/jobs/view/4496103880"
-    },
-    {
-      "key": "job:4490536187",
-      "title": "Intern Admin",
-      "company": "American Water",
-      "location": "St Louis, MO",
-      "posted_at": 1798278709,
-      "link": "https://www.linkedin.com/jobs/view/4490536187"
-    },
-    {
-      "key": "job:4464805886",
-      "title": "Water and Wastewater Internship - Summer 2027",
-      "company": "DOWL",
-      "location": "Billings, MT",
-      "posted_at": 1798282717,
-      "link": "https://www.linkedin.com/jobs/view/4464805886"
-    },
-    {
-      "key": "job:4490537464",
-      "title": "JMSC-P Boundary Enclave Administrator Intern",
-      "company": "General Dynamics Information Technology",
-      "location": "Honolulu, HI",
-      "posted_at": 1798276038,
-      "link": "https://www.linkedin.com/jobs/view/4490537464"
-    },
-    {
-      "key": "job:4464108212",
-      "title": "Industrial Environmental Intern (Summer 2027)",
-      "company": "HDR",
-      "location": "Omaha, NE",
-      "posted_at": 1798278709,
-      "link": "https://www.linkedin.com/jobs/view/4464108212"
-    },
-    {
-      "key": "job:4482432417",
-      "title": "Intern, Compensation & Benefits Tax",
-      "company": "Alvarez & Marsal",
-      "location": "Denver, CO",
-      "posted_at": 1798279653,
-      "link": "https://www.linkedin.com/jobs/view/4482432417"
-    },
-    {
-      "key": "job:4455969578",
-      "title": "Intern, Global Transaction Tax - Summer 2027",
-      "company": "Alvarez & Marsal",
-      "location": "New York, NY",
-      "posted_at": 1798278718,
-      "link": "https://www.linkedin.com/jobs/view/4455969578"
-    },
-    {
-      "key": "job:4498571508",
-      "title": "MBA Intern: Collins Aerospace Strategy & Business Development (Summer 2027)",
-      "company": "Collins Aerospace",
-      "location": "Charlotte, NC",
-      "posted_at": 1798278718,
-      "link": "https://www.linkedin.com/jobs/view/4498571508"
-    },
-    {
-      "key": "job:4504294612",
-      "title": "Investment and Risk Management Intern",
-      "company": "Orlin Circle",
-      "location": "San Francisco, CA",
-      "posted_at": 1798283815,
-      "link": "https://www.linkedin.com/jobs/view/4504294612"
-    },
-    {
-      "key": "job:4473916633",
-      "title": "Civil Engineering Internship - 2027",
-      "company": "Mott MacDonald",
-      "location": "Jacksonville, FL",
-      "posted_at": 1798289575,
-      "link": "https://www.linkedin.com/jobs/view/4473916633"
-    },
-    {
-      "key": "job:4462548842",
-      "title": "Summer 2027 Intern - Financial Analyst - Undergraduate & MBA",
-      "company": "WD",
-      "location": "San Jose, CA",
-      "posted_at": 1798278718,
-      "link": "https://www.linkedin.com/jobs/view/4462548842"
-    },
-    {
-      "key": "job:4488959558",
-      "title": "Advanced Energy Intern",
-      "company": "TRC Companies, Inc.",
-      "location": "New Brunswick, NJ",
-      "posted_at": 1798282318,
-      "link": "https://www.linkedin.com/jobs/view/4488959558"
-    },
-    {
-      "key": "job:4488948884",
-      "title": "Summer ESG, Sustainability, & Trade Compliance Internship",
-      "company": "Tapestry",
-      "location": "New York, NY",
-      "posted_at": 1798287415,
-      "link": "https://www.linkedin.com/jobs/view/4488948884"
-    },
-    {
-      "key": "job:4504700415",
-      "title": "Pre-Construction Intern",
-      "company": "Tenvault",
-      "location": "Chicago, IL",
-      "posted_at": 1798285918,
-      "link": "https://www.linkedin.com/jobs/view/4504700415"
-    },
-    {
-      "key": "job:4460620947",
-      "title": "2027 MBA Summer Intern \u2013 Credit Research Analyst, US",
-      "company": "PIMCO",
-      "location": "Newport Beach, CA",
-      "posted_at": 1798280215,
-      "link": "https://www.linkedin.com/jobs/view/4460620947"
-    },
-    {
-      "key": "job:4465322807",
-      "title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
-      "company": "Langan Engineering & Environmental Services",
-      "location": "Jacksonville, FL",
-      "posted_at": 1798278718,
-      "link": "https://www.linkedin.com/jobs/view/4465322807"
-    },
-    {
-      "key": "job:4497554252",
-      "title": "Rutgers Intern",
-      "company": "Jefferson Health",
-      "location": "Stratford, NJ",
-      "posted_at": 1798278732,
-      "link": "https://www.linkedin.com/jobs/view/4497554252"
-    },
-    {
-      "key": "job:4481134545",
-      "title": "Legal Innovation and Automation Intern",
-      "company": "Teradata",
-      "location": "San Diego, CA",
-      "posted_at": 1798276624,
-      "link": "https://www.linkedin.com/jobs/view/4481134545"
-    },
-    {
-      "key": "job:4496106087",
-      "title": "Portfolio Management Intern",
-      "company": "American Industrial Transport - AITX",
-      "location": "Chicago, IL",
-      "posted_at": 1798280224,
-      "link": "https://www.linkedin.com/jobs/view/4496106087"
-    },
-    {
-      "key": "job:4474549563",
-      "title": "Product Management Project Intern (Global Payment) - 2027 Start",
-      "company": "ByteDance",
-      "location": "San Jose, CA",
-      "posted_at": 1798280224,
-      "link": "https://www.linkedin.com/jobs/view/4474549563"
-    },
-    {
-      "key": "job:4497705714",
-      "title": "Intern Operations",
-      "company": "American Water",
-      "location": "Scranton, PA",
-      "posted_at": 1798278742,
-      "link": "https://www.linkedin.com/jobs/view/4497705714"
-    },
-    {
-      "key": "job:4490732994",
-      "title": "Associate Product Manager Intern",
-      "company": "Entegris",
-      "location": "Chaska, MN",
-      "posted_at": 1798280281,
-      "link": "https://www.linkedin.com/jobs/view/4490732994"
-    },
-    {
-      "key": "job:4497570922",
-      "title": "Product and Technology Intern (Summer 2027)",
-      "company": "First Solar",
-      "location": "Perrysburg, OH",
-      "posted_at": 1798279706,
-      "link": "https://www.linkedin.com/jobs/view/4497570922"
-    },
-    {
-      "key": "job:4490729964",
-      "title": "Technical Marketing Intern",
-      "company": "Entegris",
-      "location": "Chaska, MN",
-      "posted_at": 1798280281,
-      "link": "https://www.linkedin.com/jobs/view/4490729964"
-    },
-    {
-      "key": "job:4475049721",
-      "title": "Site Reliability Engineer Intern (Data Infra) - 2027 Fall",
-      "company": "ByteDance",
-      "location": "San Jose, CA",
-      "posted_at": 1798279717,
-      "link": "https://www.linkedin.com/jobs/view/4475049721"
-    },
-    {
-      "key": "job:4475065184",
-      "title": "Cloud Acceleration Research Intern (DPU & AI Infra) - 2027 Start (PhD)",
-      "company": "ByteDance",
-      "location": "Seattle, WA",
-      "posted_at": 1798280296,
-      "link": "https://www.linkedin.com/jobs/view/4475065184"
-    },
-    {
-      "key": "job:4474561136",
-      "title": "Research Intern (Inference Infrastructure) - 2027 Start (PhD)",
-      "company": "ByteDance",
-      "location": "San Jose, CA",
-      "posted_at": 1798280296,
-      "link": "https://www.linkedin.com/jobs/view/4474561136"
-    },
-    {
-      "key": "job:4448125968",
-      "title": "Production System Engineer Project Intern (Server DevOps) - 2027 Start",
-      "company": "ByteDance",
-      "location": "San Jose, CA",
-      "posted_at": 1798280296,
-      "link": "https://www.linkedin.com/jobs/view/4448125968"
-    },
-    {
-      "key": "job:4474552362",
-      "title": "Production System Engineer Project Intern (Server DevOps) - 2027 Start",
-      "company": "ByteDance",
-      "location": "New York, NY",
-      "posted_at": 1798278773,
-      "link": "https://www.linkedin.com/jobs/view/4474552362"
-    },
-    {
-      "key": "job:4414643630",
-      "title": "Security Intern",
-      "company": "Legends Global",
-      "location": "West Conshohocken, PA",
-      "posted_at": 1798280327,
-      "link": "https://www.linkedin.com/jobs/view/4414643630"
-    },
-    {
-      "key": "job:4495791764",
-      "title": "Technology- Infrastructure & Security Internship",
-      "company": "American Industrial Transport - AITX",
-      "location": "St Charles, MO",
-      "posted_at": 1798282383,
-      "link": "https://www.linkedin.com/jobs/view/4495791764"
-    },
-    {
-      "key": "job:4490552169",
-      "title": "Cybersecurity Intern",
-      "company": "Origin Bank",
-      "location": "Ruston, LA",
-      "posted_at": 1798283334,
-      "link": "https://www.linkedin.com/jobs/view/4490552169"
-    },
-    {
-      "key": "job:4490791290",
-      "title": "Security Governance & Risk Intern",
-      "company": "Cohesity",
-      "location": "Heathrow, FL",
-      "posted_at": 1798279104,
-      "link": "https://www.linkedin.com/jobs/view/4490791290"
-    },
-    {
-      "key": "job:4498541446",
-      "title": "Technical Account Manager Co-op",
-      "company": "Proofpoint",
-      "location": "Pittsburgh, PA",
-      "posted_at": 1798276754,
-      "link": "https://www.linkedin.com/jobs/view/4498541446"
-    },
-    {
-      "key": "job:4480633838",
-      "title": "Research Scientist Intern, AI Alignment",
-      "company": "Meta",
-      "location": "Boston, MA",
-      "posted_at": 1798288847,
-      "link": "https://www.linkedin.com/jobs/view/4480633838"
-    },
-    {
-      "key": "job:4506603010",
-      "title": "Technical Sales Intern - Tampa",
-      "company": "Captiveaire - Region 114 Western PA",
-      "location": "Tampa, FL",
-      "posted_at": 1798271593,
-      "link": "https://www.linkedin.com/jobs/view/4506603010"
-    },
-    {
-      "key": "job:4490536159",
-      "title": "Engineering Intern",
-      "company": "American Water",
-      "location": "St Louis, MO",
-      "posted_at": 1798278793,
-      "link": "https://www.linkedin.com/jobs/view/4490536159"
-    },
-    {
-      "key": "job:4472633378",
-      "title": "Technical Sales and Strategy Intern (Summer 2027)",
-      "company": "Amrize",
-      "location": "Franklin, TN",
-      "posted_at": 1798282230,
-      "link": "https://www.linkedin.com/jobs/view/4472633378"
-    },
-    {
-      "key": "job:4498846206",
-      "title": "R&D Co-op",
-      "company": "Mitsubishi Chemical America",
-      "location": "Greer, SC",
-      "posted_at": 1798290134,
-      "link": "https://www.linkedin.com/jobs/view/4498846206"
-    },
-    {
-      "key": "job:4482734585",
-      "title": "Intern Bachelors Engineering",
-      "company": "Solstice Advanced Materials",
-      "location": "Spokane, WA",
-      "posted_at": 1798285993,
-      "link": "https://www.linkedin.com/jobs/view/4482734585"
-    },
-    {
-      "key": "job:4505270949",
-      "title": "Design Lab Engineer Intern (Winter-Spring...",
-      "company": "Xtalks",
-      "location": "Exton, PA",
-      "posted_at": 1798276754,
-      "link": "https://www.linkedin.com/jobs/view/4505270949"
-    },
-    {
-      "key": "job:4472618636",
-      "title": "Service Delivery Intern (IT Helpdesk) - Summer 2027",
-      "company": "RF-SMART",
-      "location": "Jacksonville, FL",
-      "posted_at": 1798280366,
-      "link": "https://www.linkedin.com/jobs/view/4472618636"
-    },
-    {
-      "key": "job:4418031594",
-      "title": "PMO Enterprise Technology Intern",
-      "company": "Legends Global",
-      "location": "Frisco, TX",
-      "posted_at": 1798279758,
-      "link": "https://www.linkedin.com/jobs/view/4418031594"
-    },
-    {
-      "key": "job:4496107069",
-      "title": "Technology & Governance Internship",
-      "company": "American Industrial Transport - AITX",
-      "location": "St Charles, MO",
-      "posted_at": 1798282402,
-      "link": "https://www.linkedin.com/jobs/view/4496107069"
-    },
-    {
-      "key": "job:4498844766",
-      "title": "IT Intern",
-      "company": "Cupertino Electric, Inc.",
-      "location": "San Jose, CA",
-      "posted_at": 1798276766,
-      "link": "https://www.linkedin.com/jobs/view/4498844766"
-    },
-    {
-      "key": "job:4473963355",
-      "title": "Systems Engineering Co-op - Boeing Platforms Displays (Summer/Fall)",
-      "company": "Collins Aerospace",
-      "location": "Cedar Rapids, IA",
-      "posted_at": 1798278818,
-      "link": "https://www.linkedin.com/jobs/view/4473963355"
-    },
-    {
-      "key": "job:4480640520",
-      "title": "Research Scientist Intern, FAIR - Multimodal Foundations (PhD)",
-      "company": "Meta",
-      "location": "Boston, MA",
-      "posted_at": 1798288098,
-      "link": "https://www.linkedin.com/jobs/view/4480640520"
-    },
-    {
-      "key": "job:4452895010",
-      "title": "Technical Sales Engineer Co-op - Entry Level Sales Program 2027",
-      "company": "IBM",
-      "location": "University Park, TX",
-      "posted_at": 1798291182,
-      "link": "https://www.linkedin.com/jobs/view/4452895010"
-    },
-    {
-      "key": "job:4497578786",
-      "title": "Warranty Engineering College Co-op",
-      "company": "Dauch",
-      "location": "Detroit, MI",
-      "posted_at": 1798276853,
-      "link": "https://www.linkedin.com/jobs/view/4497578786"
-    },
-    {
-      "key": "job:4483144786",
-      "title": "Cheese Manufacturing Intern",
-      "company": "Tillamook County Creamery Association",
-      "location": "Pendleton, OR",
-      "posted_at": 1798290113,
-      "link": "https://www.linkedin.com/jobs/view/4483144786"
-    },
-    {
-      "key": "job:4490557138",
-      "title": "Sales Analytics Intern 2027 (USA)",
-      "company": "Pinterest",
-      "location": "San Francisco, CA",
-      "posted_at": 1798291193,
-      "link": "https://www.linkedin.com/jobs/view/4490557138"
-    },
-    {
-      "key": "job:4466032726",
-      "title": "Project Engineering Co-op - Spring, Summer & Fall 2027 Opportunities",
-      "company": "Emerson",
-      "location": "Blue Bell, PA",
-      "posted_at": 1798282499,
-      "link": "https://www.linkedin.com/jobs/view/4466032726"
-    },
-    {
-      "key": "job:4490523604",
-      "title": "Intern Ops",
-      "company": "American Water",
-      "location": "Davenport, IA",
-      "posted_at": 1798276878,
-      "link": "https://www.linkedin.com/jobs/view/4490523604"
-    },
-    {
-      "key": "job:4496153546",
-      "title": "Salesforce Software Engineer Intern",
-      "company": "Tactile Medical",
-      "location": "Minneapolis, MN",
-      "posted_at": 1798294126,
-      "link": "https://www.linkedin.com/jobs/view/4496153546"
-    },
-    {
       "key": "job:4479441850",
       "title": "Software Engineer Intern",
       "company": "Acuity Insurance",
@@ -1009,14 +41,6 @@
       "link": "https://www.linkedin.com/jobs/view/4488990498"
     },
     {
-      "key": "job:4434132945",
-      "title": "Software Engineer, Internship",
-      "company": "Palantir Technologies",
-      "location": "Denver, CO",
-      "posted_at": 1798292944,
-      "link": "https://www.linkedin.com/jobs/view/4434132945"
-    },
-    {
       "key": "job:4474175995",
       "title": "Software Engineering Intern",
       "company": "L3Harris Technologies",
@@ -1029,7 +53,7 @@
       "title": "Controls Engineering Intern",
       "company": "Bloom Energy",
       "location": "San Jose, CA",
-      "posted_at": 1798310944,
+      "posted_at": 1798308899,
       "link": "https://www.linkedin.com/jobs/view/4498835466"
     },
     {
@@ -1113,14 +137,6 @@
       "link": "https://www.linkedin.com/jobs/view/4464933726"
     },
     {
-      "key": "job:4482797779",
-      "title": "Frontend Software Engineer Intern",
-      "company": "Skydio",
-      "location": "San Mateo, CA",
-      "posted_at": 1798293233,
-      "link": "https://www.linkedin.com/jobs/view/4482797779"
-    },
-    {
       "key": "job:4474554404",
       "title": "Intelligence and Space Research Division Graduate Internship Program",
       "company": "Los Alamos National Laboratory",
@@ -1143,22 +159,6 @@
       "location": "Los Alamos, NM",
       "posted_at": 1798310944,
       "link": "https://www.linkedin.com/jobs/view/4474553405"
-    },
-    {
-      "key": "job:4464672503",
-      "title": "AI/ML Engineering Co-op",
-      "company": "Parker Hannifin",
-      "location": "Elyria, OH",
-      "posted_at": 1798293482,
-      "link": "https://www.linkedin.com/jobs/view/4464672503"
-    },
-    {
-      "key": "job:4482180335",
-      "title": "Intern- Technology",
-      "company": "Orgill",
-      "location": "Collierville, TN",
-      "posted_at": 1798292953,
-      "link": "https://www.linkedin.com/jobs/view/4482180335"
     },
     {
       "key": "job:4465309413",
@@ -1213,7 +213,7 @@
       "title": "Quality Engineering Intern",
       "company": "SWIVEL",
       "location": "San Antonio, TX",
-      "posted_at": 1798310999,
+      "posted_at": 1798308634,
       "link": "https://www.linkedin.com/jobs/view/4464932792"
     },
     {
@@ -1257,22 +257,6 @@
       "link": "https://www.linkedin.com/jobs/view/4463922116"
     },
     {
-      "key": "job:4482744821",
-      "title": "SDET Intern",
-      "company": "Copart",
-      "location": "Dallas, TX",
-      "posted_at": 1798292999,
-      "link": "https://www.linkedin.com/jobs/view/4482744821"
-    },
-    {
-      "key": "job:4496163169",
-      "title": "Data Analytics & Enablement Intern",
-      "company": "Tactile Medical",
-      "location": "Minneapolis, MN",
-      "posted_at": 1798293928,
-      "link": "https://www.linkedin.com/jobs/view/4496163169"
-    },
-    {
       "key": "job:4465308416",
       "title": "Summer Associate (Business Intelligence & Data Analytics)",
       "company": "Navy Federal Credit Union",
@@ -1301,7 +285,7 @@
       "title": "Intern, Supply Chain",
       "company": "Zekelman Industries",
       "location": "Farrell, PA",
-      "posted_at": 1798303830,
+      "posted_at": 1798301447,
       "link": "https://www.linkedin.com/jobs/view/4474511626"
     },
     {
@@ -1311,14 +295,6 @@
       "location": "El Paso, TX",
       "posted_at": 1798307518,
       "link": "https://www.linkedin.com/jobs/view/4498837710"
-    },
-    {
-      "key": "job:4473361149",
-      "title": "2027 Co-op Data Analytics & Digital Tools (IOPS)",
-      "company": "Regeneron",
-      "location": "Rensselaer, NY",
-      "posted_at": 1798293030,
-      "link": "https://www.linkedin.com/jobs/view/4473361149"
     },
     {
       "key": "job:4490539817",
@@ -1389,7 +365,7 @@
       "title": "Sustainability Intern",
       "company": "Sensience",
       "location": "Columbus, OH",
-      "posted_at": 1798307430,
+      "posted_at": 1798305047,
       "link": "https://www.linkedin.com/jobs/view/4481950898"
     },
     {
@@ -1565,16 +541,8 @@
       "title": "Scientific ML for Fluid Dynamics Simulations Internship",
       "company": "Siemens",
       "location": "Princeton, NJ",
-      "posted_at": 1798307459,
+      "posted_at": 1798305322,
       "link": "https://www.linkedin.com/jobs/view/4497716594"
-    },
-    {
-      "key": "job:4463931696",
-      "title": "Research Intern \u2014 AI and Quantum Algorithms for Optimization 2027",
-      "company": "IBM",
-      "location": "Yorktown Heights, NY",
-      "posted_at": 1798293059,
-      "link": "https://www.linkedin.com/jobs/view/4463931696"
     },
     {
       "key": "job:4489517079",
@@ -1617,14 +585,6 @@
       "link": "https://www.linkedin.com/jobs/view/4452296260"
     },
     {
-      "key": "job:4504706230",
-      "title": "Technical Sales & Consulting Intern",
-      "company": "Nexora Solutions",
-      "location": "Milwaukee, WI",
-      "posted_at": 1798293109,
-      "link": "https://www.linkedin.com/jobs/view/4504706230"
-    },
-    {
       "key": "job:4498843317",
       "title": "Business Analyst Intern",
       "company": "Veradigm\u00ae",
@@ -1655,14 +615,6 @@
       "location": "Canton, MI",
       "posted_at": 1798296709,
       "link": "https://www.linkedin.com/jobs/view/4498841642"
-    },
-    {
-      "key": "job:4497548488",
-      "title": "Cybersecurity Intern",
-      "company": "Lindsay Corporation",
-      "location": "Omaha, NE",
-      "posted_at": 1798293109,
-      "link": "https://www.linkedin.com/jobs/view/4497548488"
     },
     {
       "key": "job:4473967974",
@@ -1735,14 +687,6 @@
       "location": "Pensacola, FL",
       "posted_at": 1798311118,
       "link": "https://www.linkedin.com/jobs/view/4465305912"
-    },
-    {
-      "key": "job:4464169331",
-      "title": "Right of Way Intern - Environmental Services, Stakeholder Management Services (Akron)",
-      "company": "Burns & McDonnell",
-      "location": "Akron, OH",
-      "posted_at": 1798293118,
-      "link": "https://www.linkedin.com/jobs/view/4464169331"
     },
     {
       "key": "job:4484369974",
@@ -1865,28 +809,12 @@
       "link": "https://www.linkedin.com/jobs/view/4482774901"
     },
     {
-      "key": "job:4498868208",
-      "title": "Media & Sponsorship New Ventures Internship",
-      "company": "Live Nation Entertainment",
-      "location": "West Hollywood, CA",
-      "posted_at": 1798293132,
-      "link": "https://www.linkedin.com/jobs/view/4498868208"
-    },
-    {
       "key": "job:4496162106",
       "title": "Financial Analysis Intern (Spring Semester)",
       "company": "Essex Brownell",
       "location": "Fort Wayne, IN",
       "posted_at": 1798307542,
       "link": "https://www.linkedin.com/jobs/view/4496162106"
-    },
-    {
-      "key": "job:4474348176",
-      "title": "Internship - Credit & Structured Finance, Market Risk",
-      "company": "Societe Generale",
-      "location": "New York, NY",
-      "posted_at": 1798279692,
-      "link": "https://www.linkedin.com/jobs/view/4474348176"
     },
     {
       "key": "job:4488986810",
@@ -1927,14 +855,6 @@
       "location": "Chicago, IL",
       "posted_at": 1798300672,
       "link": "https://www.linkedin.com/jobs/view/4489263608"
-    },
-    {
-      "key": "job:4498586375",
-      "title": "Marketing Intern",
-      "company": "Franklin Electric",
-      "location": "Madison, WI",
-      "posted_at": 1798293472,
-      "link": "https://www.linkedin.com/jobs/view/4498586375"
     },
     {
       "key": "job:4465324330",
@@ -1997,23 +917,15 @@
       "title": "Forensic Analyst Intern",
       "company": "BAE Systems, Inc.",
       "location": "San Diego, CA",
-      "posted_at": 1798307583,
+      "posted_at": 1798305251,
       "link": "https://www.linkedin.com/jobs/view/4496154422"
-    },
-    {
-      "key": "job:4496136330",
-      "title": "Intern",
-      "company": "SouthState Bank",
-      "location": "Charlotte, NC",
-      "posted_at": 1798293183,
-      "link": "https://www.linkedin.com/jobs/view/4496136330"
     },
     {
       "key": "job:4474531060",
       "title": "IT Operations Intern (Fall 2027)",
       "company": "Hendrickson",
       "location": "Canton, OH",
-      "posted_at": 1798307583,
+      "posted_at": 1798305251,
       "link": "https://www.linkedin.com/jobs/view/4474531060"
     },
     {
@@ -2057,28 +969,12 @@
       "link": "https://www.linkedin.com/jobs/view/4488589226"
     },
     {
-      "key": "job:4482761303",
-      "title": "Engineering Planning Intern",
-      "company": "American Water",
-      "location": "Camden, NJ",
-      "posted_at": 1798279743,
-      "link": "https://www.linkedin.com/jobs/view/4482761303"
-    },
-    {
       "key": "job:4489518016",
       "title": "(2027 Intern) \u2013 Package Architect",
       "company": "MediaTek",
       "location": "San Jose, CA",
       "posted_at": 1798296899,
       "link": "https://www.linkedin.com/jobs/view/4489518016"
-    },
-    {
-      "key": "job:4489590964",
-      "title": "GE Vernova Technical Field Advisor Intern - 2027",
-      "company": "GE Vernova",
-      "location": "Massachusetts, United States",
-      "posted_at": 1798293193,
-      "link": "https://www.linkedin.com/jobs/view/4489590964"
     },
     {
       "key": "job:4472849129",
@@ -2141,7 +1037,7 @@
       "title": "Materials Co-op",
       "company": "Greenheck Group",
       "location": "Schofield, WI",
-      "posted_at": 1798311289,
+      "posted_at": 1798308957,
       "link": "https://www.linkedin.com/jobs/view/4496139548"
     },
     {
@@ -2205,7 +1101,7 @@
       "title": "Summer Associate (Business Intelligence & Data Analytics)",
       "company": "Navy Federal Credit Union",
       "location": "Winchester, VA",
-      "posted_at": 1798311352,
+      "posted_at": 1798308665,
       "link": "https://www.linkedin.com/jobs/view/4465323301"
     },
     {
@@ -2389,7 +1285,7 @@
       "title": "Intern",
       "company": "CommonSpirit Health",
       "location": "Garden City, KS",
-      "posted_at": 1798350732,
+      "posted_at": 1798348374,
       "link": "https://www.linkedin.com/jobs/view/4505297960"
     },
     {
@@ -2405,7 +1301,7 @@
       "title": "Polyester Specialty Fibers Marketing Intern 2027",
       "company": "PT Indorama Petrochemical",
       "location": "Hilton Head Island, South Carolina Area",
-      "posted_at": 1798347142,
+      "posted_at": 1798344774,
       "link": "https://www.linkedin.com/jobs/view/4506618945"
     },
     {
@@ -2413,7 +1309,7 @@
       "title": "EHS Analyst Intern 2027",
       "company": "PT Indorama Petrochemical",
       "location": "Hilton Head Island, South Carolina Area",
-      "posted_at": 1798347142,
+      "posted_at": 1798344786,
       "link": "https://www.linkedin.com/jobs/view/4506623838"
     },
     {
@@ -2429,8 +1325,1256 @@
       "title": "Intern, Applied Sports Science",
       "company": "The University of Texas at Austin",
       "location": "Austin, TX",
-      "posted_at": 1798350846,
+      "posted_at": 1798348522,
       "link": "https://www.linkedin.com/jobs/view/4506637119"
+    },
+    {
+      "key": "job:4506648254",
+      "title": "Full Stack Development Intern, Full-time Internship (Jan - June 2027)",
+      "company": "State Street",
+      "location": "Quincy, MA",
+      "posted_at": 1798373394,
+      "link": "https://www.linkedin.com/jobs/view/4506648254"
+    },
+    {
+      "key": "job:4463958792",
+      "title": "Software Engineer - Internship (Summer 2027)",
+      "company": "Nominal",
+      "location": "Austin, TX",
+      "posted_at": 1798373394,
+      "link": "https://www.linkedin.com/jobs/view/4463958792"
+    },
+    {
+      "key": "job:4491006333",
+      "title": "Summer 2027 - Software Engineer Intern",
+      "company": "Shield",
+      "location": "San Diego, CA",
+      "posted_at": 1798373394,
+      "link": "https://www.linkedin.com/jobs/view/4491006333"
+    },
+    {
+      "key": "job:4481641517",
+      "title": "Software Engineering Intern - Applications, Infotainment & Mobile (Summer 2027)",
+      "company": "Rivian and Volkswagen Group Technologies",
+      "location": "Palo Alto, CA",
+      "posted_at": 1798369794,
+      "link": "https://www.linkedin.com/jobs/view/4481641517"
+    },
+    {
+      "key": "job:4481644351",
+      "title": "Software Engineering Intern - Embedded Platforms (Summer 2027)",
+      "company": "Rivian and Volkswagen Group Technologies",
+      "location": "Irvine, CA",
+      "posted_at": 1798373394,
+      "link": "https://www.linkedin.com/jobs/view/4481644351"
+    },
+    {
+      "key": "job:4464684830",
+      "title": "Software Engineer Co-op (Summer/Fall 2027) - Onsite",
+      "company": "Collins Aerospace",
+      "location": "Cedar Rapids, IA",
+      "posted_at": 1798366194,
+      "link": "https://www.linkedin.com/jobs/view/4464684830"
+    },
+    {
+      "key": "job:4490791950",
+      "title": "June 2027 Co-Op - Software Engineer Intern",
+      "company": "Shield",
+      "location": "Dallas, TX",
+      "posted_at": 1798369794,
+      "link": "https://www.linkedin.com/jobs/view/4490791950"
+    },
+    {
+      "key": "job:4475058410",
+      "title": "Software Engineer Intern (Relational Database) - 2027 Summer",
+      "company": "ByteDance",
+      "location": "San Jose, CA",
+      "posted_at": 1798366426,
+      "link": "https://www.linkedin.com/jobs/view/4475058410"
+    },
+    {
+      "key": "job:4506642563",
+      "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "company": "State Street",
+      "location": "Quincy, MA",
+      "posted_at": 1798373394,
+      "link": "https://www.linkedin.com/jobs/view/4506642563"
+    },
+    {
+      "key": "job:4475055566",
+      "title": "Software Engineer Intern (AI Infra Compute) - 2027 Summer",
+      "company": "ByteDance",
+      "location": "San Jose, CA",
+      "posted_at": 1798369794,
+      "link": "https://www.linkedin.com/jobs/view/4475055566"
+    },
+    {
+      "key": "job:4467314777",
+      "title": "Mission Dev Engineer - Internship (Summer 2027)",
+      "company": "Nominal",
+      "location": "Los Angeles, CA",
+      "posted_at": 1798373394,
+      "link": "https://www.linkedin.com/jobs/view/4467314777"
+    },
+    {
+      "key": "job:4463089131",
+      "title": "Information Technology - Application Development Internship (hybrid)",
+      "company": "TruStage",
+      "location": "Madison, WI",
+      "posted_at": 1798366194,
+      "link": "https://www.linkedin.com/jobs/view/4463089131"
+    },
+    {
+      "key": "job:4488976996",
+      "title": "AI Software Engineer Intern 2027",
+      "company": "IBM",
+      "location": "San Jose, CA",
+      "posted_at": 1798378025,
+      "link": "https://www.linkedin.com/jobs/view/4488976996"
+    },
+    {
+      "key": "job:4498874866",
+      "title": "Technology Intern",
+      "company": "OneMain Financial",
+      "location": "Washington DC-Baltimore Area",
+      "posted_at": 1798362594,
+      "link": "https://www.linkedin.com/jobs/view/4498874866"
+    },
+    {
+      "key": "job:4491029610",
+      "title": "AI Engineer, Intern",
+      "company": "Postman",
+      "location": "San Francisco, CA",
+      "posted_at": 1798376994,
+      "link": "https://www.linkedin.com/jobs/view/4491029610"
+    },
+    {
+      "key": "job:4434132944",
+      "title": "Software Engineer, Internship - Defense Tech",
+      "company": "Palantir Technologies",
+      "location": "New York, NY",
+      "posted_at": 1798379306,
+      "link": "https://www.linkedin.com/jobs/view/4434132944"
+    },
+    {
+      "key": "job:4455965680",
+      "title": "Intern/Co-op - Digital/Information Technology (Fall 2027)",
+      "company": "Marathon Petroleum Corporation",
+      "location": "Findlay, OH",
+      "posted_at": 1798380034,
+      "link": "https://www.linkedin.com/jobs/view/4455965680"
+    },
+    {
+      "key": "job:4472838957",
+      "title": "Software Engineering - PhD Intern",
+      "company": "Intel",
+      "location": "Hillsboro, OR",
+      "posted_at": 1798373394,
+      "link": "https://www.linkedin.com/jobs/view/4472838957"
+    },
+    {
+      "key": "job:4472840492",
+      "title": "Generative AI Engineering Intern",
+      "company": "Tractian",
+      "location": "Atlanta, GA",
+      "posted_at": 1798379874,
+      "link": "https://www.linkedin.com/jobs/view/4472840492"
+    },
+    {
+      "key": "job:4481910544",
+      "title": "Student Intern, Software & Hardware Engineer",
+      "company": "Celestica",
+      "location": "Austin, TX",
+      "posted_at": 1798376994,
+      "link": "https://www.linkedin.com/jobs/view/4481910544"
+    },
+    {
+      "key": "job:4474368393",
+      "title": "Master's Machine Learning Internship 2027 (USA)",
+      "company": "Pinterest",
+      "location": "Palo Alto, CA",
+      "posted_at": 1798377425,
+      "link": "https://www.linkedin.com/jobs/view/4474368393"
+    },
+    {
+      "key": "job:4454926837",
+      "title": "Software Engineering Intern",
+      "company": "Tractian",
+      "location": "Atlanta, GA",
+      "posted_at": 1798379506,
+      "link": "https://www.linkedin.com/jobs/view/4454926837"
+    },
+    {
+      "key": "job:4473101196",
+      "title": "Machine Learning Engineer Intern (Recommendations and Search) - 2027 Summer",
+      "company": "TikTok USDS Joint Venture",
+      "location": "Seattle, WA",
+      "posted_at": 1798373394,
+      "link": "https://www.linkedin.com/jobs/view/4473101196"
+    },
+    {
+      "key": "job:4465341796",
+      "title": "Cloud Data Engineer Intern, Summer 2027 (REQ#43424)",
+      "company": "Amway",
+      "location": "Ada, MI",
+      "posted_at": 1798366194,
+      "link": "https://www.linkedin.com/jobs/view/4465341796"
+    },
+    {
+      "key": "job:4491096584",
+      "title": "Intern, Software Data Integration Engineer",
+      "company": "Martin Marietta",
+      "location": "Raleigh, NC",
+      "posted_at": 1798369794,
+      "link": "https://www.linkedin.com/jobs/view/4491096584"
+    },
+    {
+      "key": "job:4480089896",
+      "title": "Operations Research Intern (PhD), Summer 2027",
+      "company": "DoorDash",
+      "location": "Sunnyvale, CA",
+      "posted_at": 1798362594,
+      "link": "https://www.linkedin.com/jobs/view/4480089896"
+    },
+    {
+      "key": "job:4505530241",
+      "title": "Intern - Software Engineer, AI",
+      "company": "Remote Hunter",
+      "location": "United States",
+      "posted_at": 1798376994,
+      "link": "https://www.linkedin.com/jobs/view/4505530241"
+    },
+    {
+      "key": "job:4472985733",
+      "title": "Machine Learning Engineer Intern (Recommendations and Search) - 2027 Summer",
+      "company": "TikTok USDS Joint Venture",
+      "location": "San Jose, CA",
+      "posted_at": 1798373394,
+      "link": "https://www.linkedin.com/jobs/view/4472985733"
+    },
+    {
+      "key": "job:4472544707",
+      "title": "Intern - DRAM ARCHITECTURE",
+      "company": "Micron Technology",
+      "location": "Boise, ID",
+      "posted_at": 1798362594,
+      "link": "https://www.linkedin.com/jobs/view/4472544707"
+    },
+    {
+      "key": "job:4455975208",
+      "title": "Intern/Co-op - Digital/Information Technology (Fall 2027)",
+      "company": "Marathon Petroleum Corporation",
+      "location": "San Antonio, TX",
+      "posted_at": 1798377005,
+      "link": "https://www.linkedin.com/jobs/view/4455975208"
+    },
+    {
+      "key": "job:4505522254",
+      "title": "Trainee (Intern) Full Stack Developer",
+      "company": "Ryzoe",
+      "location": "United States",
+      "posted_at": 1798366486,
+      "link": "https://www.linkedin.com/jobs/view/4505522254"
+    },
+    {
+      "key": "job:4481642525",
+      "title": "Software Engineering Intern - Connected Systems (Summer 2027)",
+      "company": "Rivian and Volkswagen Group Technologies",
+      "location": "Palo Alto, CA",
+      "posted_at": 1798369818,
+      "link": "https://www.linkedin.com/jobs/view/4481642525"
+    },
+    {
+      "key": "job:4506634690",
+      "title": "Backend Developer Intern",
+      "company": "AgileGrid Solutions",
+      "location": "United States",
+      "posted_at": 1798373418,
+      "link": "https://www.linkedin.com/jobs/view/4506634690"
+    },
+    {
+      "key": "job:4475045940",
+      "title": "Software Engineer Intern (Traffic Infrastructure) - 2027 Summer",
+      "company": "ByteDance",
+      "location": "San Jose, CA",
+      "posted_at": 1798366426,
+      "link": "https://www.linkedin.com/jobs/view/4475045940"
+    },
+    {
+      "key": "job:4472546739",
+      "title": "Intern - DRAM ARCHITECTURE",
+      "company": "Micron Technology",
+      "location": "San Jose, CA",
+      "posted_at": 1798362618,
+      "link": "https://www.linkedin.com/jobs/view/4472546739"
+    },
+    {
+      "key": "job:4499414096",
+      "title": "AI & Digital Tools Intern, Fluids Product Development",
+      "company": "Cooper Standard",
+      "location": "Northville, MI",
+      "posted_at": 1798377018,
+      "link": "https://www.linkedin.com/jobs/view/4499414096"
+    },
+    {
+      "key": "job:4504723866",
+      "title": "Engineer Intern",
+      "company": "Hydromenta Systems",
+      "location": "Atlanta, GA",
+      "posted_at": 1798369818,
+      "link": "https://www.linkedin.com/jobs/view/4504723866"
+    },
+    {
+      "key": "job:4506630853",
+      "title": "Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)",
+      "company": "State Street",
+      "location": "Quincy, MA",
+      "posted_at": 1798373418,
+      "link": "https://www.linkedin.com/jobs/view/4506630853"
+    },
+    {
+      "key": "job:4506649225",
+      "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
+      "company": "State Street",
+      "location": "Burlington, MA",
+      "posted_at": 1798373418,
+      "link": "https://www.linkedin.com/jobs/view/4506649225"
+    },
+    {
+      "key": "job:4506649226",
+      "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
+      "company": "State Street",
+      "location": "Quincy, MA",
+      "posted_at": 1798373418,
+      "link": "https://www.linkedin.com/jobs/view/4506649226"
+    },
+    {
+      "key": "job:4475045887",
+      "title": "Research Intern (AI-Native Databases) - 2027 Start (PhD)",
+      "company": "ByteDance",
+      "location": "San Jose, CA",
+      "posted_at": 1798366226,
+      "link": "https://www.linkedin.com/jobs/view/4475045887"
+    },
+    {
+      "key": "job:4506634721",
+      "title": "UX/UI Design Intern - Full-time Internship (Jan - June 2027)",
+      "company": "State Street",
+      "location": "Burlington, MA",
+      "posted_at": 1798373434,
+      "link": "https://www.linkedin.com/jobs/view/4506634721"
+    },
+    {
+      "key": "job:4506639586",
+      "title": "UX/UI Design Intern - Full-time Internship (Jan - June 2027)",
+      "company": "State Street",
+      "location": "Quincy, MA",
+      "posted_at": 1798373434,
+      "link": "https://www.linkedin.com/jobs/view/4506639586"
+    },
+    {
+      "key": "job:4488970197",
+      "title": "Summer IT, Digital & Data Analytics Internship",
+      "company": "Tapestry",
+      "location": "New York, NY",
+      "posted_at": 1798379612,
+      "link": "https://www.linkedin.com/jobs/view/4488970197"
+    },
+    {
+      "key": "job:4496125598",
+      "title": "Supply Chain Planning Intern",
+      "company": "KLA",
+      "location": "Ann Arbor, MI",
+      "posted_at": 1798373447,
+      "link": "https://www.linkedin.com/jobs/view/4496125598"
+    },
+    {
+      "key": "job:4475031829",
+      "title": "Data Science Intern - Summer of 2027",
+      "company": "Jewelers Mutual Group",
+      "location": "Neenah, WI",
+      "posted_at": 1798366247,
+      "link": "https://www.linkedin.com/jobs/view/4475031829"
+    },
+    {
+      "key": "job:4506642559",
+      "title": "State Street Product Team - Data Intelligence - Summer Internship 2027",
+      "company": "State Street",
+      "location": "Boston, MA",
+      "posted_at": 1798373447,
+      "link": "https://www.linkedin.com/jobs/view/4506642559"
+    },
+    {
+      "key": "job:4488975932",
+      "title": "Liquidnet Business Management & Analytics Summer Internship",
+      "company": "Liquidnet",
+      "location": "New York, NY",
+      "posted_at": 1798366247,
+      "link": "https://www.linkedin.com/jobs/view/4488975932"
+    },
+    {
+      "key": "job:4465803777",
+      "title": "Technology Integration Solutions Intern, Summer 2027 (REQ#43549)",
+      "company": "Amway",
+      "location": "Ada, MI",
+      "posted_at": 1798362886,
+      "link": "https://www.linkedin.com/jobs/view/4465803777"
+    },
+    {
+      "key": "job:4464570975",
+      "title": "Intern, Damages & Valuations (Summer 2027)",
+      "company": "Secretariat",
+      "location": "Washington, DC",
+      "posted_at": 1798369847,
+      "link": "https://www.linkedin.com/jobs/view/4464570975"
+    },
+    {
+      "key": "job:4497764006",
+      "title": "Undergraduate Summer Internships in Coppell, TX",
+      "company": "AstraZeneca",
+      "location": "Coppell, TX",
+      "posted_at": 1798362647,
+      "link": "https://www.linkedin.com/jobs/view/4497764006"
+    },
+    {
+      "key": "job:4504718922",
+      "title": "Customer Success Intern",
+      "company": "TechVyne",
+      "location": "Milwaukee, WI",
+      "posted_at": 1798359047,
+      "link": "https://www.linkedin.com/jobs/view/4504718922"
+    },
+    {
+      "key": "job:4481624626",
+      "title": "Data Scientist Intern (Summer 2027)",
+      "company": "HDR",
+      "location": "Boise, ID",
+      "posted_at": 1798366247,
+      "link": "https://www.linkedin.com/jobs/view/4481624626"
+    },
+    {
+      "key": "job:4481624628",
+      "title": "Data Scientist Intern (Summer 2027)",
+      "company": "HDR",
+      "location": "Salt Lake City, UT",
+      "posted_at": 1798366247,
+      "link": "https://www.linkedin.com/jobs/view/4481624628"
+    },
+    {
+      "key": "job:4463921397",
+      "title": "2027 Summer Intern: Global Capabilities and Life Science",
+      "company": "PepsiCo",
+      "location": "Valhalla, NY",
+      "posted_at": 1798373447,
+      "link": "https://www.linkedin.com/jobs/view/4463921397"
+    },
+    {
+      "key": "job:4463930327",
+      "title": "2027 Summer Intern: Global Capabilities and Life Science",
+      "company": "PepsiCo",
+      "location": "Plano, TX",
+      "posted_at": 1798373447,
+      "link": "https://www.linkedin.com/jobs/view/4463930327"
+    },
+    {
+      "key": "job:4506632862",
+      "title": "Sales Enablement- Summer internship - CRD",
+      "company": "State Street",
+      "location": "Burlington, MA",
+      "posted_at": 1798373447,
+      "link": "https://www.linkedin.com/jobs/view/4506632862"
+    },
+    {
+      "key": "job:4474722481",
+      "title": "Fall Space Planning Analytics Co-op",
+      "company": "Ahold Delhaize USA",
+      "location": "Salisbury, NC",
+      "posted_at": 1798366247,
+      "link": "https://www.linkedin.com/jobs/view/4474722481"
+    },
+    {
+      "key": "job:4497755488",
+      "title": "MBA Intern Program - Oncology Business Unit",
+      "company": "AstraZeneca",
+      "location": "Gaithersburg, MD",
+      "posted_at": 1798362647,
+      "link": "https://www.linkedin.com/jobs/view/4497755488"
+    },
+    {
+      "key": "job:4501069319",
+      "title": "Finance Intern",
+      "company": "Menasha Corporation",
+      "location": "Neenah, WI",
+      "posted_at": 1798373447,
+      "link": "https://www.linkedin.com/jobs/view/4501069319"
+    },
+    {
+      "key": "job:4474715829",
+      "title": "Fall Space Planning Analytics Co-op",
+      "company": "Ahold Delhaize USA",
+      "location": "Quincy, MA",
+      "posted_at": 1798366247,
+      "link": "https://www.linkedin.com/jobs/view/4474715829"
+    },
+    {
+      "key": "job:4438552987",
+      "title": "2027 Chase Associate Program - Summer Associate Opportunity (OH, TX, DE)",
+      "company": "JPMorganChase",
+      "location": "Columbus, OH",
+      "posted_at": 1798366247,
+      "link": "https://www.linkedin.com/jobs/view/4438552987"
+    },
+    {
+      "key": "job:4446190607",
+      "title": "Intern: People Analytics and Systems",
+      "company": "EquipmentShare",
+      "location": "Columbia, MO",
+      "posted_at": 1798377047,
+      "link": "https://www.linkedin.com/jobs/view/4446190607"
+    },
+    {
+      "key": "job:4481621767",
+      "title": "Real Estate Strategy & Reporting Intern",
+      "company": "Circle K",
+      "location": "Charlotte, NC",
+      "posted_at": 1798377167,
+      "link": "https://www.linkedin.com/jobs/view/4481621767"
+    },
+    {
+      "key": "job:4491543611",
+      "title": "Operations Management Intern",
+      "company": "Menasha Corporation",
+      "location": "Neenah, WI",
+      "posted_at": 1798373447,
+      "link": "https://www.linkedin.com/jobs/view/4491543611"
+    },
+    {
+      "key": "job:4498573610",
+      "title": "Intern, Enterprise Risk Management",
+      "company": "First Financial Bank",
+      "location": "Cincinnati, OH",
+      "posted_at": 1798297847,
+      "link": "https://www.linkedin.com/jobs/view/4498573610"
+    },
+    {
+      "key": "job:4472550985",
+      "title": "Sales & Business Development Internship - Summer 2027",
+      "company": "Qualcomm",
+      "location": "San Diego, CA",
+      "posted_at": 1798369847,
+      "link": "https://www.linkedin.com/jobs/view/4472550985"
+    },
+    {
+      "key": "job:4483150559",
+      "title": "Cheese Manufacturing Intern",
+      "company": "Tillamook County Creamery Association",
+      "location": "Hermiston, OR",
+      "posted_at": 1798373447,
+      "link": "https://www.linkedin.com/jobs/view/4483150559"
+    },
+    {
+      "key": "job:4483158388",
+      "title": "Cheese Manufacturing Intern",
+      "company": "Tillamook County Creamery Association",
+      "location": "Boardman, OR",
+      "posted_at": 1798373447,
+      "link": "https://www.linkedin.com/jobs/view/4483158388"
+    },
+    {
+      "key": "job:4481937344",
+      "title": "Biostatistics Intern",
+      "company": "Genmab",
+      "location": "Princeton, NJ",
+      "posted_at": 1798373456,
+      "link": "https://www.linkedin.com/jobs/view/4481937344"
+    },
+    {
+      "key": "job:4489810162",
+      "title": "GE Vernova Advanced Research - Summer 2027 Research Program Internship (Master's Level)",
+      "company": "GE Vernova",
+      "location": "Niskayuna, NY",
+      "posted_at": 1798373456,
+      "link": "https://www.linkedin.com/jobs/view/4489810162"
+    },
+    {
+      "key": "job:4480640522",
+      "title": "Research Scientist Intern, Central Applied Science (PhD)",
+      "company": "Meta",
+      "location": "New York, NY",
+      "posted_at": 1798377056,
+      "link": "https://www.linkedin.com/jobs/view/4480640522"
+    },
+    {
+      "key": "job:4472600216",
+      "title": "Machine Learning Engineer Intern",
+      "company": "KLA",
+      "location": "Milpitas, CA",
+      "posted_at": 1798373456,
+      "link": "https://www.linkedin.com/jobs/view/4472600216"
+    },
+    {
+      "key": "job:4489346531",
+      "title": "Research Scientist Intern, Smart Glasses in Wearables AI (PhD)",
+      "company": "Meta",
+      "location": "New York, NY",
+      "posted_at": 1798373456,
+      "link": "https://www.linkedin.com/jobs/view/4489346531"
+    },
+    {
+      "key": "job:4506630852",
+      "title": "Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027)",
+      "company": "State Street",
+      "location": "Quincy, MA",
+      "posted_at": 1798373465,
+      "link": "https://www.linkedin.com/jobs/view/4506630852"
+    },
+    {
+      "key": "job:4475042972",
+      "title": "Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start",
+      "company": "ByteDance",
+      "location": "Seattle, WA",
+      "posted_at": 1798369865,
+      "link": "https://www.linkedin.com/jobs/view/4475042972"
+    },
+    {
+      "key": "job:4474562047",
+      "title": "Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start",
+      "company": "ByteDance",
+      "location": "San Jose, CA",
+      "posted_at": 1798366426,
+      "link": "https://www.linkedin.com/jobs/view/4474562047"
+    },
+    {
+      "key": "job:4481639113",
+      "title": "Data Scientist Intern (Summer 2027)",
+      "company": "HDR",
+      "location": "Omaha, NE",
+      "posted_at": 1798366265,
+      "link": "https://www.linkedin.com/jobs/view/4481639113"
+    },
+    {
+      "key": "job:4455307808",
+      "title": "Intern/Co-op - Commercial (Fall 2027)",
+      "company": "Marathon Petroleum Corporation",
+      "location": "San Antonio, TX",
+      "posted_at": 1798380417,
+      "link": "https://www.linkedin.com/jobs/view/4455307808"
+    },
+    {
+      "key": "job:4475059338",
+      "title": "AI Perception Intern (PICO) - 2027 Start (PhD)",
+      "company": "ByteDance",
+      "location": "San Jose, CA",
+      "posted_at": 1798366277,
+      "link": "https://www.linkedin.com/jobs/view/4475059338"
+    },
+    {
+      "key": "job:4481034676",
+      "title": "Research Scientist Intern, AI Core Machine Learning (PhD)",
+      "company": "Meta",
+      "location": "Sunnyvale, CA",
+      "posted_at": 1798377077,
+      "link": "https://www.linkedin.com/jobs/view/4481034676"
+    },
+    {
+      "key": "job:4475065092",
+      "title": "Research Intern (ByteBrain-AIOps) - 2027 Start (PhD)",
+      "company": "ByteDance",
+      "location": "San Jose, CA",
+      "posted_at": 1798366277,
+      "link": "https://www.linkedin.com/jobs/view/4475065092"
+    },
+    {
+      "key": "job:4463941199",
+      "title": "Quantum Algorithms and Quantum Machine Learning Intern 2027",
+      "company": "IBM",
+      "location": "Chicago, IL",
+      "posted_at": 1798378037,
+      "link": "https://www.linkedin.com/jobs/view/4463941199"
+    },
+    {
+      "key": "job:4457049227",
+      "title": "Research Intern, AI Security - FRA",
+      "company": "Fujitsu",
+      "location": "Pittsburgh, PA",
+      "posted_at": 1798373477,
+      "link": "https://www.linkedin.com/jobs/view/4457049227"
+    },
+    {
+      "key": "job:4475055555",
+      "title": "Software Engineer Intern (AI Infra Compute) - 2027 Summer",
+      "company": "ByteDance",
+      "location": "Seattle, WA",
+      "posted_at": 1798366292,
+      "link": "https://www.linkedin.com/jobs/view/4475055555"
+    },
+    {
+      "key": "job:4480639582",
+      "title": "Research Scientist Intern, FAIR - Multimodal Foundations (PhD)",
+      "company": "Meta",
+      "location": "Seattle, WA",
+      "posted_at": 1798377092,
+      "link": "https://www.linkedin.com/jobs/view/4480639582"
+    },
+    {
+      "key": "job:4480650090",
+      "title": "Research Scientist Intern, FAIR - Multimodal Foundations (PhD)",
+      "company": "Meta",
+      "location": "New York, NY",
+      "posted_at": 1798377092,
+      "link": "https://www.linkedin.com/jobs/view/4480650090"
+    },
+    {
+      "key": "job:4475052557",
+      "title": "Research Scientist Intern (Multi-modal Agentic Databases) - 2027 Start (PhD)",
+      "company": "ByteDance",
+      "location": "San Jose, CA",
+      "posted_at": 1798366307,
+      "link": "https://www.linkedin.com/jobs/view/4475052557"
+    },
+    {
+      "key": "job:4474368391",
+      "title": "PhD Machine Learning Internship 2027 (USA)",
+      "company": "Pinterest",
+      "location": "New York, NY",
+      "posted_at": 1798377107,
+      "link": "https://www.linkedin.com/jobs/view/4474368391"
+    },
+    {
+      "key": "job:4480687916",
+      "title": "Chemistry R&D Intern",
+      "company": "KLA",
+      "location": "Totowa, NJ",
+      "posted_at": 1798369907,
+      "link": "https://www.linkedin.com/jobs/view/4480687916"
+    },
+    {
+      "key": "job:4475048701",
+      "title": "Research Intern (Frontier AI Systems) - 2027 Start (PhD)",
+      "company": "ByteDance",
+      "location": "San Jose, CA",
+      "posted_at": 1798369919,
+      "link": "https://www.linkedin.com/jobs/view/4475048701"
+    },
+    {
+      "key": "job:4461949251",
+      "title": "Technology Consulting Intern - 1898 & Co. (Kansas City)",
+      "company": "Burns & McDonnell",
+      "location": "Kansas City, MO",
+      "posted_at": 1798378426,
+      "link": "https://www.linkedin.com/jobs/view/4461949251"
+    },
+    {
+      "key": "job:4464562966",
+      "title": "Intern, Engineering Sciences (Summer 2027)",
+      "company": "Secretariat",
+      "location": "Denver, CO",
+      "posted_at": 1798369932,
+      "link": "https://www.linkedin.com/jobs/view/4464562966"
+    },
+    {
+      "key": "job:4488958560",
+      "title": "Advanced Energy Intern",
+      "company": "TRC Companies, Inc.",
+      "location": "New Brunswick, NJ",
+      "posted_at": 1798369932,
+      "link": "https://www.linkedin.com/jobs/view/4488958560"
+    },
+    {
+      "key": "job:4489300381",
+      "title": "Advanced Energy Intern",
+      "company": "TRC Companies, Inc.",
+      "location": "New York, NY",
+      "posted_at": 1798366332,
+      "link": "https://www.linkedin.com/jobs/view/4489300381"
+    },
+    {
+      "key": "job:4501071075",
+      "title": "Business Transformation Intern",
+      "company": "Menasha Corporation",
+      "location": "Neenah, WI",
+      "posted_at": 1798373532,
+      "link": "https://www.linkedin.com/jobs/view/4501071075"
+    },
+    {
+      "key": "job:4497789102",
+      "title": "Banking Associate Summer Internship Program 2027 Chicago",
+      "company": "Archer",
+      "location": "Chicago, IL",
+      "posted_at": 1798373532,
+      "link": "https://www.linkedin.com/jobs/view/4497789102"
+    },
+    {
+      "key": "job:4443625994",
+      "title": "Electrical Engineering Intern",
+      "company": "Garver",
+      "location": "Harlingen, TX",
+      "posted_at": 1798377132,
+      "link": "https://www.linkedin.com/jobs/view/4443625994"
+    },
+    {
+      "key": "job:4466010986",
+      "title": "Intern/Co-op - Environmental (Summer 2027)",
+      "company": "Langan Engineering & Environmental Services",
+      "location": "Arlington, VA",
+      "posted_at": 1798366332,
+      "link": "https://www.linkedin.com/jobs/view/4466010986"
+    },
+    {
+      "key": "job:4489317407",
+      "title": "Engineering Intern",
+      "company": "Alliance Technical Group",
+      "location": "Baton Rouge, LA",
+      "posted_at": 1798378538,
+      "link": "https://www.linkedin.com/jobs/view/4489317407"
+    },
+    {
+      "key": "job:4473941832",
+      "title": "Intern/Co-op - Environmental (Summer 2027)",
+      "company": "Langan Engineering & Environmental Services",
+      "location": "Princeton, NJ",
+      "posted_at": 1798366332,
+      "link": "https://www.linkedin.com/jobs/view/4473941832"
+    },
+    {
+      "key": "job:4464122075",
+      "title": "Industrial Wastewater Intern (Summer 2027)",
+      "company": "HDR",
+      "location": "Omaha, NE",
+      "posted_at": 1798366332,
+      "link": "https://www.linkedin.com/jobs/view/4464122075"
+    },
+    {
+      "key": "job:4464119120",
+      "title": "Intern, Engineering Sciences (Summer 2027)",
+      "company": "Secretariat",
+      "location": "Houston, TX",
+      "posted_at": 1798366359,
+      "link": "https://www.linkedin.com/jobs/view/4464119120"
+    },
+    {
+      "key": "job:4504746248",
+      "title": "Business Development Engineer Intern",
+      "company": "Vexra Engineering",
+      "location": "Rochester, NY",
+      "posted_at": 1798380654,
+      "link": "https://www.linkedin.com/jobs/view/4504746248"
+    },
+    {
+      "key": "job:4504277252",
+      "title": "-Investment and Risk Management Intern-",
+      "company": "VoltEdge Pro Systems",
+      "location": "San Francisco, CA",
+      "posted_at": 1798373559,
+      "link": "https://www.linkedin.com/jobs/view/4504277252"
+    },
+    {
+      "key": "job:4490790441",
+      "title": "2027 Summer Internship - Finance (San Jose, California)",
+      "company": "Rosendin",
+      "location": "California, United States",
+      "posted_at": 1798373559,
+      "link": "https://www.linkedin.com/jobs/view/4490790441"
+    },
+    {
+      "key": "job:4465878120",
+      "title": "Finance Intern - SEC Reporting (Summer 2027)",
+      "company": "Vertiv",
+      "location": "Westerville, OH",
+      "posted_at": 1798373559,
+      "link": "https://www.linkedin.com/jobs/view/4465878120"
+    },
+    {
+      "key": "job:4464115887",
+      "title": "Environmental Scientist Intern - Environmental Services, Environmental & Regulatory Compliance (Chicago)",
+      "company": "Burns & McDonnell",
+      "location": "Chicago, IL",
+      "posted_at": 1798378479,
+      "link": "https://www.linkedin.com/jobs/view/4464115887"
+    },
+    {
+      "key": "job:4505101418",
+      "title": "Process Engineering Intern - Buildings (Summer 2027)",
+      "company": "Stantec",
+      "location": "Boise, ID",
+      "posted_at": 1798369959,
+      "link": "https://www.linkedin.com/jobs/view/4505101418"
+    },
+    {
+      "key": "job:4482809183",
+      "title": "Summer 2027 Intern - Finance (Accounting)",
+      "company": "ATI",
+      "location": "Natrona Heights, PA",
+      "posted_at": 1798373559,
+      "link": "https://www.linkedin.com/jobs/view/4482809183"
+    },
+    {
+      "key": "job:4427487995",
+      "title": "Business Analyst / PMO Intern",
+      "company": "Autoliv",
+      "location": "Auburn Hills, MI",
+      "posted_at": 1798369974,
+      "link": "https://www.linkedin.com/jobs/view/4427487995"
+    },
+    {
+      "key": "job:4466898548",
+      "title": "Treasury Payment Strategy Office Intern",
+      "company": "UPS",
+      "location": "Atlanta, GA",
+      "posted_at": 1798377834,
+      "link": "https://www.linkedin.com/jobs/view/4466898548"
+    },
+    {
+      "key": "job:4501059800",
+      "title": "Supply Chain Analytics Intern",
+      "company": "Menasha Corporation",
+      "location": "Neenah, WI",
+      "posted_at": 1798373574,
+      "link": "https://www.linkedin.com/jobs/view/4501059800"
+    },
+    {
+      "key": "job:4496155415",
+      "title": "Patient Services Intern",
+      "company": "Tactile Medical",
+      "location": "Minneapolis, MN",
+      "posted_at": 1798297974,
+      "link": "https://www.linkedin.com/jobs/view/4496155415"
+    },
+    {
+      "key": "job:4498856567",
+      "title": "Corporate Purchasing - Summer Internship 2027",
+      "company": "PACCAR",
+      "location": "Bellevue, WA",
+      "posted_at": 1798312374,
+      "link": "https://www.linkedin.com/jobs/view/4498856567"
+    },
+    {
+      "key": "job:4488991354",
+      "title": "Corporate Finance Intern (Summer 2027)",
+      "company": "Robinhood",
+      "location": "New York, NY",
+      "posted_at": 1798366386,
+      "link": "https://www.linkedin.com/jobs/view/4488991354"
+    },
+    {
+      "key": "job:4497572682",
+      "title": "Product Management Intern \u2013\u00a0Summer 2027",
+      "company": "Tanium",
+      "location": "Addison, TX",
+      "posted_at": 1798312394,
+      "link": "https://www.linkedin.com/jobs/view/4497572682"
+    },
+    {
+      "key": "job:4489870411",
+      "title": "Intern - Product Application & Marketing Engineer (Summer 2027)",
+      "company": "Epiroc",
+      "location": "Garland, TX",
+      "posted_at": 1798373594,
+      "link": "https://www.linkedin.com/jobs/view/4489870411"
+    },
+    {
+      "key": "job:4504742288",
+      "title": "Project Management Intern",
+      "company": "Focus Loom",
+      "location": "Peachtree City, GA",
+      "posted_at": 1798380014,
+      "link": "https://www.linkedin.com/jobs/view/4504742288"
+    },
+    {
+      "key": "job:4504739431",
+      "title": "Project Management Intern",
+      "company": "Sterling Bridge",
+      "location": "Irvine, CA",
+      "posted_at": 1798379294,
+      "link": "https://www.linkedin.com/jobs/view/4504739431"
+    },
+    {
+      "key": "job:4477018815",
+      "title": "Product Designer - Internship (Summer 2027)",
+      "company": "Nominal",
+      "location": "New York, NY",
+      "posted_at": 1798373594,
+      "link": "https://www.linkedin.com/jobs/view/4477018815"
+    },
+    {
+      "key": "job:4477027403",
+      "title": "Product Designer - Internship (Summer 2027)",
+      "company": "Nominal",
+      "location": "Los Angeles, CA",
+      "posted_at": 1798369994,
+      "link": "https://www.linkedin.com/jobs/view/4477027403"
+    },
+    {
+      "key": "job:4481617837",
+      "title": "EPKINLY FL/DLBCL Commercial Marketing Intern",
+      "company": "Genmab",
+      "location": "Princeton, NJ",
+      "posted_at": 1798378214,
+      "link": "https://www.linkedin.com/jobs/view/4481617837"
+    },
+    {
+      "key": "job:4472196300",
+      "title": "Product Development Engineer Intern",
+      "company": "KLA",
+      "location": "Milpitas, CA",
+      "posted_at": 1798369994,
+      "link": "https://www.linkedin.com/jobs/view/4472196300"
+    },
+    {
+      "key": "job:4474550527",
+      "title": "Site Reliability Engineer Intern (Data Infra) - 2027 Fall",
+      "company": "ByteDance",
+      "location": "Seattle, WA",
+      "posted_at": 1798366426,
+      "link": "https://www.linkedin.com/jobs/view/4474550527"
+    },
+    {
+      "key": "job:4490793975",
+      "title": "IT Intern \u2013 DevSecOps",
+      "company": "Old Republic Commercial Risk",
+      "location": "Philadelphia, PA",
+      "posted_at": 1798362826,
+      "link": "https://www.linkedin.com/jobs/view/4490793975"
+    },
+    {
+      "key": "job:4475045865",
+      "title": "Site Reliability Engineer Intern (Data Infra) - 2027 Summer",
+      "company": "ByteDance",
+      "location": "Seattle, WA",
+      "posted_at": 1798366426,
+      "link": "https://www.linkedin.com/jobs/view/4475045865"
+    },
+    {
+      "key": "job:4474540910",
+      "title": "Research Intern (Inference Infrastructure) - 2027 Start (PhD)",
+      "company": "ByteDance",
+      "location": "Seattle, WA",
+      "posted_at": 1798366426,
+      "link": "https://www.linkedin.com/jobs/view/4474540910"
+    },
+    {
+      "key": "job:4474547552",
+      "title": "Research Intern (AI Compute) - 2027 Start (PhD)",
+      "company": "ByteDance",
+      "location": "Seattle, WA",
+      "posted_at": 1798366426,
+      "link": "https://www.linkedin.com/jobs/view/4474547552"
+    },
+    {
+      "key": "job:4475057415",
+      "title": "Machine Learning Engineer Intern (AML-Engine-Orchestration) - 2027 Start",
+      "company": "ByteDance",
+      "location": "San Jose, CA",
+      "posted_at": 1798366426,
+      "link": "https://www.linkedin.com/jobs/view/4475057415"
+    },
+    {
+      "key": "job:4475056520",
+      "title": "AI Infrastructure Engineer Intern (Compute Efficiency & Scheduling) - 2027 Summer",
+      "company": "ByteDance",
+      "location": "San Jose, CA",
+      "posted_at": 1798370026,
+      "link": "https://www.linkedin.com/jobs/view/4475056520"
+    },
+    {
+      "key": "job:4466415978",
+      "title": "Engineering Internship",
+      "company": "Elveo",
+      "location": "Chantilly, VA",
+      "posted_at": 1798373640,
+      "link": "https://www.linkedin.com/jobs/view/4466415978"
+    },
+    {
+      "key": "job:4506637639",
+      "title": "Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)",
+      "company": "State Street",
+      "location": "Quincy, MA",
+      "posted_at": 1798373651,
+      "link": "https://www.linkedin.com/jobs/view/4506637639"
+    },
+    {
+      "key": "job:4475063172",
+      "title": "Network Security Software Engineer Intern (Security Engineering) - 2027 Fall",
+      "company": "ByteDance",
+      "location": "San Jose, CA",
+      "posted_at": 1798366451,
+      "link": "https://www.linkedin.com/jobs/view/4475063172"
+    },
+    {
+      "key": "job:4480635776",
+      "title": "Research Scientist Intern, AI Alignment",
+      "company": "Meta",
+      "location": "Bellevue, WA",
+      "posted_at": 1798377251,
+      "link": "https://www.linkedin.com/jobs/view/4480635776"
+    },
+    {
+      "key": "job:4503739393",
+      "title": "Internal Audit Intern",
+      "company": "Menasha Corporation",
+      "location": "Neenah, WI",
+      "posted_at": 1798373651,
+      "link": "https://www.linkedin.com/jobs/view/4503739393"
+    },
+    {
+      "key": "job:4465312382",
+      "title": "Summer Associate Internship (Security Standards Governance)",
+      "company": "Navy Federal Credit Union",
+      "location": "Vienna, VA",
+      "posted_at": 1798308851,
+      "link": "https://www.linkedin.com/jobs/view/4465312382"
+    },
+    {
+      "key": "job:4465309418",
+      "title": "Summer Associate Internship (Identity & Access Management)",
+      "company": "Navy Federal Credit Union",
+      "location": "Vienna, VA",
+      "posted_at": 1798312451,
+      "link": "https://www.linkedin.com/jobs/view/4465309418"
+    },
+    {
+      "key": "job:4465309401",
+      "title": "Summer Associate Internship (Technical Risk Analyst - Security)",
+      "company": "Navy Federal Credit Union",
+      "location": "Pensacola, FL",
+      "posted_at": 1798312451,
+      "link": "https://www.linkedin.com/jobs/view/4465309401"
+    },
+    {
+      "key": "job:4466019421",
+      "title": "Inkjet Application Engineering Intern",
+      "company": "EFI",
+      "location": "Ypsilanti, MI",
+      "posted_at": 1798305278,
+      "link": "https://www.linkedin.com/jobs/view/4466019421"
+    },
+    {
+      "key": "job:4465383118",
+      "title": "Intern, Environmental Scientist, Environmental Engineer, or Geologist",
+      "company": "Haley & Aldrich",
+      "location": "Bucks County, PA",
+      "posted_at": 1798377278,
+      "link": "https://www.linkedin.com/jobs/view/4465383118"
+    },
+    {
+      "key": "job:4482735615",
+      "title": "Intern Bachelors Engineering",
+      "company": "Solstice Advanced Materials",
+      "location": "Metropolis, IL",
+      "posted_at": 1798373678,
+      "link": "https://www.linkedin.com/jobs/view/4482735615"
+    },
+    {
+      "key": "job:4504894591",
+      "title": "Process Engineering Intern - Buildings (Summer 2027)",
+      "company": "Stantec",
+      "location": "Denver, CO",
+      "posted_at": 1798370078,
+      "link": "https://www.linkedin.com/jobs/view/4504894591"
+    },
+    {
+      "key": "job:4464112123",
+      "title": "Water/Wastewater Intern (Summer 2027)",
+      "company": "HDR",
+      "location": "Omaha, NE",
+      "posted_at": 1798366478,
+      "link": "https://www.linkedin.com/jobs/view/4464112123"
+    },
+    {
+      "key": "job:4475029660",
+      "title": "Summer 2027 IT Internship",
+      "company": "Lockton",
+      "location": "Overland Park, KS",
+      "posted_at": 1798366486,
+      "link": "https://www.linkedin.com/jobs/view/4475029660"
+    },
+    {
+      "key": "job:4498877823",
+      "title": "IT Technician Intern",
+      "company": "The Reynolds and Reynolds Company",
+      "location": "Dayton, OH",
+      "posted_at": 1798366486,
+      "link": "https://www.linkedin.com/jobs/view/4498877823"
+    },
+    {
+      "key": "job:4498828506",
+      "title": "Test Engineer Intern",
+      "company": "OCLC",
+      "location": "Dublin, OH",
+      "posted_at": 1798366486,
+      "link": "https://www.linkedin.com/jobs/view/4498828506"
+    },
+    {
+      "key": "job:4465331023",
+      "title": "2027 Engineering Intern, PFT",
+      "company": "Ingersoll Rand",
+      "location": "Quincy, IL",
+      "posted_at": 1798362899,
+      "link": "https://www.linkedin.com/jobs/view/4465331023"
+    },
+    {
+      "key": "job:4463932655",
+      "title": "Microarchitecture / Software Intern 2027 - AI Accelerators Research",
+      "company": "IBM",
+      "location": "Yorktown Heights, NY",
+      "posted_at": 1798378031,
+      "link": "https://www.linkedin.com/jobs/view/4463932655"
+    },
+    {
+      "key": "job:4455321680",
+      "title": "Intern/Co-op - Commercial (Fall 2027)",
+      "company": "Marathon Petroleum Corporation",
+      "location": "Findlay, OH",
+      "posted_at": 1798380117,
+      "link": "https://www.linkedin.com/jobs/view/4455321680"
+    },
+    {
+      "key": "job:4480643429",
+      "title": "Research Scientist Intern, FAIR - Physical Engineering AI (PhD)",
+      "company": "Meta",
+      "location": "New York, NY",
+      "posted_at": 1798377346,
+      "link": "https://www.linkedin.com/jobs/view/4480643429"
+    },
+    {
+      "key": "job:4501075191",
+      "title": "Finance Intern",
+      "company": "Menasha Corporation",
+      "location": "Neenah, WI",
+      "posted_at": 1798373757,
+      "link": "https://www.linkedin.com/jobs/view/4501075191"
+    },
+    {
+      "key": "job:4419563108",
+      "title": "Engineering Co-Op",
+      "company": "Precision Castparts",
+      "location": "Groton, CT",
+      "posted_at": 1798377357,
+      "link": "https://www.linkedin.com/jobs/view/4419563108"
+    },
+    {
+      "key": "job:4483149569",
+      "title": "Cheese Manufacturing Intern",
+      "company": "Tillamook County Creamery Association",
+      "location": "Kennewick, WA",
+      "posted_at": 1798377357,
+      "link": "https://www.linkedin.com/jobs/view/4483149569"
+    },
+    {
+      "key": "job:4466017906",
+      "title": "Project Engineering Co-op - Spring, Summer & Fall 2027 Opportunities",
+      "company": "Emerson",
+      "location": "Pittsburgh, PA",
+      "posted_at": 1798366570,
+      "link": "https://www.linkedin.com/jobs/view/4466017906"
+    },
+    {
+      "key": "job:4472324827",
+      "title": "Intern, Construction Delay",
+      "company": "Secretariat",
+      "location": "Boston, MA",
+      "posted_at": 1798366570,
+      "link": "https://www.linkedin.com/jobs/view/4472324827"
     }
   ],
   "poor_runs": 0
