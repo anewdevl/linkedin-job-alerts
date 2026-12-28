@@ -324,31 +324,45 @@ def telegram_settings() -> tuple:
 
 def send_text(text: str, token: str, chat_id: str) -> bool:
     """Send one message. Errors never print the request URL, because it contains the token."""
-    for _ in range(3):
+    for attempt in range(1, 4):
+        delay = 2 ** attempt
         try:
             response = requests.post(
                 f"https://api.telegram.org/bot{token}/sendMessage",
                 json={"chat_id": chat_id, "text": text},
                 timeout=15,
             )
-            result = response.json()
-        except (requests.exceptions.RequestException, ValueError) as e:
-            print(f"  Could not reach Telegram: {type(e).__name__}")
+            if 500 <= response.status_code < 600:
+                reason = f"HTTP {response.status_code}"
+            else:
+                result = response.json()
+                if result.get("ok"):
+                    return True
+                if response.status_code != 429:
+                    break
+                reason = "rate limit"
+                delay = result.get("parameters", {}).get("retry_after", 5) + 1
+        except requests.exceptions.SSLError:
+            print("  Telegram TLS verification failed.")
             return False
-        if result.get("ok"):
-            return True
-        if response.status_code == 429:  # too many messages: wait as long as Telegram asks
-            time.sleep(min(result.get("parameters", {}).get("retry_after", 5), 60) + 1)
-            continue
-        hint = {
-            401: "TELEGRAM_TOKEN is wrong.",
-            404: "TELEGRAM_TOKEN is wrong.",
-            400: "CHAT_ID is probably wrong, or you have not pressed Start in your bot's chat.",
-            403: "Open your bot in Telegram and press Start. Also check that CHAT_ID is your own id, not the bot's.",
-        }.get(response.status_code, "")
-        print(f"  Telegram refused the message: {result.get('description', 'unknown error')}. {hint}")
-        return False
-    print("  Telegram is still limiting messages; the rest will be sent on the next run.")
+        except (requests.exceptions.ConnectionError, requests.exceptions.Timeout) as e:
+            reason = type(e).__name__
+        except (requests.exceptions.RequestException, ValueError) as e:
+            print(f"  Telegram request failed: {type(e).__name__}")
+            return False
+        if attempt == 3 or delay > 60:
+            print(f"  Telegram delivery unconfirmed after {attempt} attempt(s): {reason}.")
+            return False
+        print(f"  Telegram {reason}. Retrying in {delay}s (attempt {attempt + 1}/3).")
+        time.sleep(delay)
+
+    hint = {
+        401: "TELEGRAM_TOKEN is wrong.",
+        404: "TELEGRAM_TOKEN is wrong.",
+        400: "CHAT_ID is probably wrong, or you have not pressed Start in your bot's chat.",
+        403: "Open your bot in Telegram and press Start. Also check that CHAT_ID is your own id, not the bot's.",
+    }.get(response.status_code, "")
+    print(f"  Telegram refused the message: {result.get('description', 'unknown error')}. {hint}")
     return False
 
 
